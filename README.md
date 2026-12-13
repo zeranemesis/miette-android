@@ -1,13 +1,24 @@
-# Miette 2.1 pour Android
+# Miette 2.2 pour Android
 
 Recherchez un aliment ou scannez son code-barres pour consulter sa composition, ses allergènes et sa note sur 100. Le catalogue hors connexion comprend 107 622 références et 300 lectures nutritionnelles en français.
 
-**[Télécharger l’APK signé pour Android](https://github.com/zeranemesis/miette-android/releases/download/v2.1.0/Miette-V2.apk)** · [Inventaire détaillé](https://github.com/zeranemesis/miette-android/releases/download/v2.1.0/Inventaire-Miette-V2.html) · [Données de l’audit](Inventaire-V2.json)
+**[Télécharger l’APK signé pour Android](https://github.com/zeranemesis/miette-android/releases/download/v2.2.0/Miette-V2.apk)** · [Inventaire détaillé](https://github.com/zeranemesis/miette-android/releases/download/v2.2.0/Inventaire-Miette-V2.html) · [Données de l’audit](Inventaire-V2.json)
 
 Le dépôt contient la base dans `catalog.zip`. Le script `./build.ps1` l’extrait à la première compilation et vérifie son empreinte. Après un renouvellement des données, recréer cette archive avec `Compress-Archive -LiteralPath app/src/main/assets/catalog.db -DestinationPath catalog.zip -Force` avant de publier une nouvelle révision.
 
+# Miette 2.2 · Android
 
 Installer Miette-V2.apk sur Android 8 ou plus récent avec Android System WebView à jour. Pour conserver les données de la V1, installer par-dessus Miette.apk avec la même signature. Le paquet est signé avec une clé locale de test. L’application utilise environ 120 Mo supplémentaires pour la copie de la base lors de la première recherche. La copie suivante est vérifiée par SHA-256 avant remplacement.
+
+## Additifs et alternatives
+
+Les couleurs et pictogrammes indiquent la première fonction documentée. 61 entrées du dictionnaire, variantes comprises, comportent une synthèse de vigilance avec source. Les autres signalent que la synthèse manque. Les liens scientifiques et réglementaires sont accessibles dans chaque synthèse. Une absence de malus ne garantit aucune innocuité.
+
+Le barème éditorial de Miette retire 20 points pour E171, 10 pour la famille E249 à E252, 5 pour les sulfites E220 à E228, 5 pour les colorants E102, E104, E110, E122, E124 et E129 et 5 pour les phosphates E338 à E341, E343 et E450 à E452. Une seule déduction par famille, plafonnée au total à 25 points et à la note nutritionnelle de départ. Le montant des retraits est un choix de conception sans validation clinique. Les données ne permettent pas de mesurer l’exposition individuelle. L’alcool reste à zéro. Les notes de 10 400 produits diminuent.
+
+Sous 50, l’application recherche une alternative dans les 96 premières références de la catégorie locale, avec un meilleur score, une note nutritionnelle au moins égale, un malus au plus égal et au moins un progrès mesurable sur le sel, les sucres ou les graisses saturées. Certaines catégories disposent aussi d’une suggestion Ciqual pour un autre usage, dont l’eau pour les boissons. Vérifier les étiquettes, les portions et les allergies. Les catégories déclarées peuvent être erronées. Une meilleure note ne garantit pas un bénéfice individuel.
+
+Le test node tools/test-suggestions.cjs reproduit la recherche sur le catalogue local sans accès réseau. Il vérifie le plafond, les doublons, les fiches incomplètes, le score des suggestions et le décompte des résultats.
 
 ## Bilan de la version du 13 décembre 2026
 
@@ -54,4 +65,8 @@ Depuis la racine du dossier, avec PowerShell 7, JDK 21, Node.js 24, Android SDK 
 
 
 - Additifs, identifiants et catégories techniques reformulées à partir de la base FAO/OMS JECFA https://apps.who.int/food-additives-contaminants-jecfa-database/ et de la taxonomie https://static.openfoodfacts.org/data/taxonomies/additives.json . Repères de nomenclature et de fonction de la Food Standards Agency https://www.food.gov.uk/business-guidance/approved-additives-and-e-numbers et de l’EFSA https://www.efsa.europa.eu/sites/default/files/2022-10/120215.pdf#page=4 . Les liens vers les évaluations sont intégrés aux fiches lorsqu’ils sont disponibles.
+
+## Contrôle de la version 2.2
+
+Sur 33 962 fiches sous 50, 16 352 disposent d’une suggestion dans la même catégorie et 15 088 d’une autre option, eau comprise. Les 2 522 restantes signalent qu’aucune alternative n’a été trouvée. Ces résultats portent sur le catalogue local et ne couvrent pas les produits obtenus exclusivement en ligne.
 

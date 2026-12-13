@@ -95,12 +95,14 @@
       "jecfa": 332,
       "efsa": 153
     },
-    "apkHash": "c64453fcb20a559e3e2e363fe7e063602cf9eac0937a51a32c69392cf55c6d10"
+    "apkHash": "e9d17944e63bf8bfc9d0300d83764d61a568248bc8b40c380d09b477064607bc"
   },
   "report": {
     "Ciqual": {
       "total": 3484,
       "noted": 2828,
+      "adjusted": 0,
+      "below50": 571,
       "allEight": 2717,
       "withNova": 0,
       "withAllergens": 0,
@@ -151,6 +153,8 @@
     "FCÉN": {
       "total": 4138,
       "noted": 4138,
+      "adjusted": 0,
+      "below50": 574,
       "allEight": 4138,
       "withNova": 0,
       "withAllergens": 0,
@@ -201,6 +205,8 @@
     "Autres OFF": {
       "total": 90000,
       "noted": 90000,
+      "adjusted": 10400,
+      "below50": 22817,
       "allEight": 75874,
       "withNova": 87210,
       "withAllergens": 61042,
@@ -251,6 +257,8 @@
     "Alcools OFF": {
       "total": 10000,
       "noted": 10000,
+      "adjusted": 0,
+      "below50": 10000,
       "allEight": 880,
       "withNova": 5342,
       "withAllergens": 4795,

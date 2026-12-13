@@ -8,7 +8,7 @@ fs.writeFileSync('work/check.db',bytes)
 const database=new DatabaseSync('work/check.db',{readOnly:true})
 const source=asset('app.js').toString()
 const app=source.slice(0,source.lastIndexOf('home()'))
-const {generic,grade,fromDisk,uniqueTags,db,labels}=new Function('document','localStorage',asset('evidence.js')+';\n'+asset('data.js')+';\n'+app+'\nreturn {generic,grade,fromDisk,uniqueTags,db,labels}')({querySelector:()=>null},{getItem:()=>null})
+const {generic,grade,nutritionGrade,fromDisk,uniqueTags,db,labels}=new Function('document','localStorage',asset('evidence.js')+';\n'+asset('data.js')+';\n'+app+'\nreturn {generic,grade,nutritionGrade,fromDisk,uniqueTags,db,labels}')({querySelector:()=>null},{getItem:()=>null})
 const assert=require('node:assert/strict')
 for(const name of ['app.js','ratings.js','evidence.js','library.js','readings.js','data.js','index.html','additives.js'])assert.ok(asset(name).equals(fs.readFileSync('app/src/main/assets/'+name)),name)
 const [sections,articles]=new Function(asset('readings.js').toString()+';return [sections,articles]')()
@@ -26,10 +26,10 @@ meta.additives={total:links.length,directRoles:links.filter(x=>x.roles.length&&(
 meta.apkHash=require('crypto').createHash('sha256').update(fs.readFileSync(apk)).digest('hex')
 const report={}
 function count(group,p){
- let a=report[group]??={total:0,noted:0,allEight:0,withNova:0,withAllergens:0,withTraces:0,withAdditives:0,withDegree:0,availability:labels.map(()=>0)}
+ let a=report[group]??={total:0,noted:0,adjusted:0,below50:0,allEight:0,withNova:0,withAllergens:0,withTraces:0,withAdditives:0,withDegree:0,availability:labels.map(()=>0)}
  a.total++
  const note=grade(p)
- if(note!=null){if(!Number.isInteger(note)||note<0||note>100)throw Error('Note invalide '+p.id);a.noted++}
+ if(note!=null){if(!Number.isInteger(note)||note<0||note>100)throw Error('Note invalide '+p.id);a.noted++;if(note<nutritionGrade(p))a.adjusted++;if(note<50)a.below50++}
  if(p.v.slice(0,8).every(x=>x!=null&&x!=='traces'))a.allEight++
  if(p.nova>=1&&p.nova<=4)a.withNova++
  if(p.allergens)a.withAllergens++

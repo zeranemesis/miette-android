@@ -99,8 +99,8 @@ public class Main extends Activity {
   pool.execute(()->{
    String result="null";
    try{
-    String fields="code,product_name,product_name_fr,brands,nutriments,categories,additives_n,image_front_small_url,nova_group,allergens,traces,ingredients_text_fr,ingredients_text";
-    String url=barcode?"https://world.openfoodfacts.org/api/v2/product/"+q.replaceAll("[^0-9]","")+".json?fields="+fields+",categories_tags,allergens_tags,traces_tags,additives_tags,quantity":
+    String fields="code,product_name,product_name_fr,brands,nutriments,categories,main_category,additives_tags,additives_n,image_front_small_url,nova_group,allergens,traces,ingredients_text_fr,ingredients_text";
+    String url=barcode?"https://world.openfoodfacts.org/api/v2/product/"+q.replaceAll("[^0-9]","")+".json?fields="+fields+",categories_tags,allergens_tags,traces_tags,quantity":
     "https://search.openfoodfacts.org/search?langs=fr&page_size=20&page="+Math.max(1,page)+"&sort_by=-unique_scans_n&fields="+fields+"&q="+URLEncoder.encode(q,"UTF-8");
     HttpURLConnection c=(HttpURLConnection)new URL(url).openConnection();
     c.setRequestProperty("User-Agent","Miette/2.1 (Android; fr.miette)");

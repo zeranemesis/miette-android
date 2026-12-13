@@ -24,13 +24,17 @@ function product(o){
  const alcohol=abv>=.5||(!/sans alcool|non alcoholic|alcohol free|\b0 0\b/.test(c)&&abv!==0&&/alcoholic beverages|\b(bieres?|beers?|vins?|wines?|cidres?|vodka|rhum|whisky|champagne|gin|pastis)\b/.test(c)&&!/vinaigre|sauce|biscuit/.test(c))
  const drink=alcohol||/beverages|boissons|sodas|eaux minerales|lait frais|coca cola/.test(c)
  const v=['energy-kcal','fat','saturated-fat','carbohydrates','sugars','fiber','proteins','salt'].map(k=>{let a=n[k+'_100g'];return typeof a=='number'&&a>=0&&a<=(k=='energy-kcal'?1000:100)?a:null})
- return insert({id,name,brand,drink,alcohol,abv:isFinite(abv)&&abv>=0&&abv<=100?abv:null,v,img:o.local?id+'.jpg':String(o.image_front_small_url).startsWith('https://images.openfoodfacts.org/')?o.image_front_small_url:null,allergens:o.allergens_tags||o.allergens,traces:o.traces_tags||o.traces,nova:o.nova_group,tags:o.additives_tags,count:o.additives_n,ingredients:o.ingredients_text_fr||o.ingredients_text,full:!!o.local||Array.isArray(o.additives_tags),local:o.local})
+ return insert({id,name,brand,drink,alcohol,category:o.main_category||o.categories_tags?.slice(-1)[0],abv:isFinite(abv)&&abv>=0&&abv<=100?abv:null,v,img:o.local?id+'.jpg':String(o.image_front_small_url).startsWith('https://images.openfoodfacts.org/')?o.image_front_small_url:null,allergens:o.allergens_tags||o.allergens,traces:o.traces_tags||o.traces,nova:o.nova_group,tags:o.additives_tags,count:o.additives_n,ingredients:o.ingredients_text_fr||o.ingredients_text,full:!!o.local||Array.isArray(o.additives_tags),local:o.local})
 }
 const generic=[...db.values()]
 const popular=prods.map(product)
 for(let p of [...fav,...recent])if(!db.has(p.id))insert(p)
 function val(n){if(n==='traces')return null;return typeof n=='string'?parseFloat(n.slice(1)):n}
 function grade(p){
+ const base=nutritionGrade(p)
+ return base==null?null:Math.max(0,base-penalty(p))
+}
+function nutritionGrade(p){
  if(p.alcohol)return 0
  let [e,,sat,,sug,fib,prot,salt]=p.v.map(val)
  if([e,sat,sug,salt].some(x=>x==null))return null
@@ -235,17 +239,71 @@ function allergens(p){
  }
  return `<div class="panel"><h2>Allergènes et transformation</h2><p>Allergènes déclarés · ${esc(describe(p.allergens))}</p><p>Traces possibles · ${esc(describe(p.traces))}</p><p class="muted">Vérifiez l’emballage. Une fiche incomplète ne permet pas d’exclure un allergène.</p><p>${[1,2,3,4].includes(+p.nova)?'NOVA '+p.nova+' · '+['','aliments bruts ou peu transformés','ingrédients culinaires','aliments transformés','aliments ultra-transformés'][+p.nova]:'Groupe NOVA non renseigné'}</p></div>`
 }
+const deli=/salami|saucisson|jambon|chorizo|mortadell|charcuterie|saucisse|bacon|lardons|sausage|white hams/
+function fallbackId(p){
+ if(p.drink||p.alcohol)return 'c18066'
+ const key=norm(p.name+' '+(p.category||''))
+ const match=[
+ [deli,36308],
+ [/pate a tartiner|nutella|confitur|spreads|marmelad/,13151],
+ [/cereales|breakfast cereals|granola|muesli/,32140],
+ [/yaourt|yogurt|yoghurt|creme dessert|dessert lacte|ice cream|glace/,19593],
+ [/chips|crisps|frites/,4002],
+ [/biscuit|cookie|chocolat|gaufre|bonbon|candy|candies|confiserie|gateau|cake|barre|snack|compote|patisserie|viennoiserie|donut|brioche|croissant|caramel/,13039],
+ [/sauce tomate|ketchup|tomato sauce/,20260],
+ [/crackers|pain de mie|biscotte|bread/,7110],
+ [/amande|almond/,15000],[/cacahuete|peanut/,15001],[/noisette|hazelnut/,15004]
+ ].find(([re])=>re.test(key))
+ return match?'c'+match[1]:null
+}
+function changes(p,b){
+ if(p.alcohol)return ['Sans alcool']
+ return [[4,'Sucres'],[2,'Graisses saturées'],[7,'Sel']].flatMap(([i,title])=>{
+  const a=p.v[i],v=b.v[i]
+  return typeof a==='number'&&typeof v==='number'&&a>v&&fmt(a)!==fmt(v)?[title+' · '+fmt(a)+' → '+fmt(v)+' g']:[]
+ })
+}
+let recommendationRun=0
 async function alternatives(p){
- if(!p.category||p.alcohol||grade(p)==null)return
- const group=await lookup('','',p.category)
- if(current!==p||!group)return
- const picks=group.hits.filter(o=>o.code!==p.id&&!o.alcohol).map(fromDisk).filter(o=>grade(o)>grade(p)).sort((a,b)=>grade(b)-grade(a)).slice(0,3)
- if(picks.length)$('#alternatives').innerHTML='<h2>Mieux notés dans cette catégorie</h2><small>Comparez les ingrédients et les allergènes avant de choisir.</small>'+picks.map(item).join('')
+ const run=++recommendationRun,box=$('#alternatives'),n=grade(p)
+ if(!box||n==null)return
+ box.innerHTML=''
+ const low=n<50,group=p.category
+ const comparable=group&&!/^(?:..:)?(groceries|foods|food|autres produits|snacks|meals|produits alimentaires|beverages|sauces|desserts|dairies|sweets|other|unknown)$/i.test(group)
+ let picks=[]
+ if(comparable&&!p.alcohol){
+  for(let offset=0;offset<(low?96:24);offset+=24){
+   const data=await lookup('','',group,false,offset)
+   if(run!==recommendationRun||current!==p)return
+   if(!data)break
+   for(const o of data.hits){
+    if(o.code===p.id||o.alcohol||!!o.drink!==!!p.drink||o.v[8]>0||!o.name)continue
+    if(deli.test(norm(group))&&!deli.test(norm(o.name)))continue
+    const candidate={...o,id:o.code}
+    if(grade(candidate)>n&&(!low||nutritionGrade(candidate)>=nutritionGrade(p)&&changes(p,candidate).length&&penalty(candidate)<=penalty(p)))picks.push(o)
+   }
+   if(!data.more||picks.some(x=>grade(x)>=75))break
+  }
+ }
+ picks.sort((a,b)=>grade(b)-grade(a))
+ if(!low){
+  if(picks.length)box.innerHTML='<h2>Mieux notés dans cette catégorie</h2><small>Comparez les ingrédients et les allergènes avant de choisir.</small>'+picks.slice(0,3).map(fromDisk).map(item).join('')
+  return
+ }
+ const other=db.get(fallbackId(p))
+ const same=picks.length&&(!other||grade(picks[0])>=50||grade(other)<50||!changes(p,other).length)
+ const choice=same?fromDisk(picks[0]):other
+ if(!choice||grade(choice)<=n||!changes(p,choice).length){
+  box.innerHTML='<p class="muted">Aucune alternative comparable mieux notée trouvée dans la sélection locale.</p>'
+  return
+ }
+ const heading=p.alcohol?'Une option sans alcool':same?'Alternative mieux notée':'Une autre idée mieux notée'
+ box.innerHTML=`<div class="panel good swap"><h2>${icon('CircleCheck')}${heading}</h2><small>${same?'Même catégorie':'Autre option du catalogue'} · +${grade(choice)-n} points</small>${item(choice)}<b>${changes(p,choice).slice(0,2).join('<br>')}</b><small>${p.alcohol?'':p.drink?'Pour 100 ml du produit et 100 g d’eau. ': 'Pour 100 g. '}Vérifiez les ingrédients et allergènes avant de choisir.</small></div>`
 }
 const method=`<p>La note Miette est un repère maison non validé scientifiquement. Elle diffère du Nutri-Score et de Yuka. Comparez surtout des produits de même catégorie.</p>
 <p>Pour 100 g ou 100 ml, départ à 95. Retirez 1,6 point par gramme de sucres (maximum 45), 3 par gramme de graisses saturées (maximum 30) et 17 par gramme de sel (maximum 30). Pour les boissons, les coefficients doublent avant plafonnement.</p>
 <p>Ajoutez 2 points par gramme de fibres (maximum 10) et 0,5 par gramme de protéines (maximum 5). Arrondi entre 0 et 100. Valeur sous un seuil mesuré à sa borne supérieure. Une trace est indiquée séparément et ne remplace jamais une mesure. Bonus manquant ignoré. Sans énergie, sel, sucres ou graisses saturées, note indisponible.</p>
-<p>Par convention, toute boisson reconnue comme alcoolisée reçoit 0. Le calcul du verre utilise 0,789 g/ml d’éthanol. Les additifs sont indiqués séparément. Leur nombre ne mesure pas leur risque.</p>
+<p>Par convention, toute boisson reconnue comme alcoolisée reçoit 0. Le calcul du verre utilise 0,789 g/ml d’éthanol. Le malus maison est appliqué une fois par famille après le calcul nutritionnel, dans la limite de 25 points et sans descendre sous zéro.</p><p>−20 pour E171, −10 pour les nitrites et nitrates E249 à E252, −5 pour chacun des trois groupes suivants.</p><ul><li>Colorants E102, E104, E110, E122, E124 et E129</li><li>Sulfites E220 à E228</li><li>Phosphates E338 à E341, E343 et E450 à E452, variantes comprises</li></ul><p>Ces coefficients sont des choix éditoriaux. Ils ne mesurent ni la dose ni le risque individuel. Les autres codes et les données manquantes ne retirent aucun point. Les précautions spécifiques restent signalées quand elles sont documentées.</p>
 <p>Vigilance au-delà de 15 g de sucres totaux, 5 g de graisses saturées ou 1,5 g de sel. Seuils maison divisés par deux pour les boissons. Ces repères ne tiennent pas compte de votre situation médicale.</p>`
 const arrow=`<button class="round" onclick="back()" aria-label="Retour">${icon('ArrowLeft')}</button>`
 function info(){
@@ -288,11 +346,30 @@ const roles={...extraRoles,
  coagulant:['Coagulant','Facilite la formation d’une masse plus ferme.'],
  'flavour-enhancer':['Exhausteur de goût','Renforce des saveurs déjà présentes.']
 }
+const symbols=[
+ ['colour colour-retention-agent bleaching-agent','#8d3484','#f8e4f6','M12 3a9 9 0 1 0 0 18c4 0-2-6 3-6h3c6 0 3-12-6-12ZM7 11h.5M10 7h.5M15 8h.5M7 15h.5'],
+ ['preservative antioxidant antioxidant-synergist','#245398','#e0edff','M12 2 4 5v6q0 7 8 11 8-4 8-11V5ZM12 7v5l3 2'],
+ ['sweetener','#9f3459','#ffe2ec','m12 2 9 5v10l-9 5-9-5V7ZM3 7l9 5 9-5M12 12v10M8 5l9 5'],
+ ['emulsifier emulsifying-salt humectant stabiliser','#116769','#d6f4f1','M12 2C10 6 5 10 5 14a7 7 0 0 0 14 0c0-4-5-8-7-12ZM5 14q3-3 7 0t7 0'],
+ ['thickener gelling-agent coagulant texturizer firming-agent','#6440ad','#efe6ff','m12 3 10 5-10 5L2 8ZM2 12l10 5 10-5M2 16l10 5 10-5'],
+ ['acid acidity-regulator','#925204','#fff0cc','M3 11a9 9 0 0 0 18 0ZM6 11a6 6 0 0 0 12 0M12 11v6M12 11l-4 4m4-4 4 4M11 7Q5 8 5 3q5 0 6 4Z'],
+ ['flavour-enhancer flavouring-agent salt-substitute','#a13f18','#ffe8d9','m10 4 2.5 6L19 12l-6.5 2L10 21l-2-7-6-2 6-2ZM19 2v5m-2.5-2.5h5'],
+ ['','#4d5b70','#e9eef4','M9 3h6m-5 0v7L4 19q-1 2 2 2h12q3 0 2-2l-6-9V3M7 15h10']
+]
+function tagHeader(tag,d){
+ const role=d?.roles?.[0],w=warningFor(tag)
+ const [,ink,tint,path]=symbols.find(a=>a[0].split(' ').includes(role))||symbols[symbols.length-1]
+ const label=names[tag]||tag.replace('en:','').toUpperCase()
+ const [code,...title]=label.split(' - ')
+ const kind=d?.parent||d?.example&&!d.primary?'Famille · ':''
+ return `<summary class="taghead" style="--ink:${ink};--tint:${tint}"><span class="emblem"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${path}"/></svg></span><span class="tagbody"><span class="tagcode">${esc(code)}${w?`<span class="flag">${icon('TriangleAlert',14)} ${w[1]?'−'+w[1]+' pts / famille':'Précaution'}</span>`:''}</span>${esc(title.join(' - '))}<span class="kind">${role?kind+roles[role][0]+(d.roles.length>1?' +'+(d.roles.length-1):''):'Fonction non renseignée'}</span></span></summary>`
+}
+
 function entry(tag){
  let d=glossary[tag]
- if(!d)return `<div class="line">${esc(names[tag]||tag.replace('en:','').toUpperCase())}</div>`
+ if(!d)return `<details class="tag">${tagHeader(tag,d)}${safetyNote(tag)}</details>`
  let text=d.roles.map(k=>roles[k]).filter(Boolean).map(([role,desc])=>`<p><b>${role}</b> · ${desc}</p>`).join('')
- return `<details style="border-top:1px solid #e6ebe2;padding:10px 0;margin-top:3px"><summary>${esc(names[tag])}</summary>
+ return `<details class="tag">${tagHeader(tag,d)}${safetyNote(tag)}
  ${d.parent?`<small>Fonctions de la famille ${esc(names[d.parent])}</small>`:''}
  ${d.example&&!d.primary?("<small>Fonctions de la forme documentée · "+esc(d.example)+"</small>"):""}${text||'<p>Fonction non documentée dans cet extrait.</p>'}
  ${evidence(tag,d)}${d.children?.length?`<p>Variantes · ${esc(d.children.map(k=>names[k]).filter(Boolean).join(' · '))}</p>`:''}
@@ -301,12 +378,12 @@ function entry(tag){
 }
 function dictionary(){
  scrollYList=scrollY;current='glossary'
- main.innerHTML=arrow+`<h1>Additifs alimentaires</h1><p>Retrouvez un code ou un nom et ouvrez sa fiche. Les fonctions indiquées dépendent de la recette.</p><div class="search" style="margin:15px 0">${icon('Search')}<input type="search" placeholder="E322, lécithines…" oninput="findTags(this.value)"></div><section></section>`
+ main.innerHTML=arrow+`<h1>Additifs alimentaires</h1><p>La couleur et le symbole indiquent la fonction. Ouvrez une fiche pour consulter les risques et les sources. Un code sans malus peut aussi présenter un risque.</p><div class="search" style="margin:15px 0">${icon('Search')}<input type="search" placeholder="Code, nom ou fonction…" oninput="findTags(this.value)"></div><section></section>`
  findTags('');scrollTo(0,0)
 }
 function findTags(term,n=30){
  let s=norm(term).replace(/\s/g,'')
- const keys=Object.keys(glossary).filter(k=>norm(names[k]).replace(/\s/g,'').includes(s)).sort((a,b)=>a.localeCompare(b,'fr',{numeric:true}))
+ const keys=Object.keys(glossary).filter(k=>norm([names[k],...glossary[k].roles.map(r=>roles[r][0])].join(" ")).replace(/\s/g,'').includes(s)).sort((a,b)=>a.localeCompare(b,'fr',{numeric:true}))
  $('section').innerHTML=`<p class="muted">${keys.length} entrée(s) · fonctions documentées par Open Food Facts et le JECFA · cadre européen <a href="https://eur-lex.europa.eu/eli/reg/2008/1333/oj?locale=fr">1333/2008</a></p><div class="panel">${keys.slice(0,n).map(entry).join('')||'Aucune correspondance.'}</div>`+(keys.length>n?`<button class="primary" onclick="findTags('${s}',${n+30})">Afficher plus</button>`:'')
 }
 function additives(p){
@@ -321,11 +398,12 @@ async function detail(id){
  recent=[p,...recent.filter(x=>x.id!=id)].slice(0,50);save('recent',recent)
  let unit=p.drink&&!p.g?'ml':'g'
  main.innerHTML=`<header>${arrow}<b>Fiche ${p.g?'aliment':'produit'}</b><button class="round" id="heart" aria-label="Favori" onclick="toggle()"></button></header>
- <div class="detail">${pic(p)}<h1>${esc(p.name)}</h1><p>${esc(p.brand)}${p.quantity?" · "+esc(p.quantity):""}</p>${score(p)}<p class="muted">Note Miette · pour 100 ${unit}</p></div>
+ <div class="detail">${pic(p)}<h1>${esc(p.name)}</h1><p>${esc(p.brand)}${p.quantity?" · "+esc(p.quantity):""}</p>${score(p)}<p class="muted">Note Miette · pour 100 ${unit}</p><div id="impact">${breakdown(p)}</div></div>
+ <div id="alternatives"></div>
  ${p.alcohol?calculator(p):p.abv>0?`<p>Alcool déclaré · ${fmt(p.abv)} % vol.</p>`:''}${insights(p)}
  <div id="allergens">${allergens(p)}</div><div class="panel" id="add">${additives(p)}</div>
  <div class="panel"><h2>Valeurs nutritionnelles</h2><label>Portion <input type="number" step="any" id="portion" value="100" oninput="nutrition()"> ${unit}</label><div id="table"></div><small>— Valeur non renseignée. Les traces ne sont pas assimilées à zéro.</small></div>
- <div id="alternatives"></div>${related(p)}<details class="panel"><summary>Comment est calculée la note ?</summary>${method}</details>
+ ${related(p)}<details class="panel"><summary>Comment est calculée la note ?</summary>${method}</details>
  <p class="muted">${p.id.startsWith('cca')?'Santé Canada · FCÉN 2015 · sel estimé par sodium × 2,5. Glucides totaux incluant les fibres.':p.g?'Anses · Ciqual 2025 · composition moyenne':`<a href="https://fr.openfoodfacts.org/produit/${id}">Open Food Facts · ${id}</a> · Vérifiez l’étiquette.`}</p>`
  heart();nutrition();alternatives(p);if(p.alcohol)calc();scrollTo(0,0)
  if(!p.g&&p.local&&!p.refreshed&&!p.updated&&window.Phone?.lookup){
@@ -340,7 +418,7 @@ async function detail(id){
   const res=await api(id,true)
   if(res?.product&&current===p){
    Object.assign(p,{allergens:res.product.allergens_tags||p.allergens,traces:res.product.traces_tags||p.traces,nova:res.product.nova_group,tags:res.product.additives_tags,count:res.product.additives_n,ingredients:res.product.ingredients_text_fr||res.product.ingredients_text||p.ingredients,full:true})
-   $('#allergens').innerHTML=allergens(p);$('#add').innerHTML=additives(p);save('recent',recent)
+    $('.detail .score').outerHTML=score(p);$('#impact').innerHTML=breakdown(p);alternatives(p);$('#allergens').innerHTML=allergens(p);$('#add').innerHTML=additives(p);save('recent',recent)
   }
  }
 }
