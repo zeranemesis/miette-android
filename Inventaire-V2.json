@@ -1,0 +1,302 @@
+{
+  "meta": {
+    "source": "https://static.openfoodfacts.org/data/en.openfoodfacts.org.products.csv.gz",
+    "sha256": "020f9174368a81cd90fa8240cc244224e867866bb55e4c2991e8d768512b86ee",
+    "license": "Open Food Facts · ODbL 1.0 / DbCL",
+    "total": 4961472,
+    "fr": 1306346,
+    "invalid": 672539,
+    "selected": [
+      90000,
+      10000
+    ],
+    "featured": 13,
+    "version": "e3f5b8bb5c0f8d8d86d54c1332f5efa8ac4c5609aa10d6da4b1b9fde6e3c4213",
+    "confidence": {
+      "A": 403,
+      "B": 33,
+      "C": 50,
+      "D": 114
+    },
+    "readings": {
+      "total": 300,
+      "sections": [
+        {
+          "title": "Fruits frais",
+          "count": 20
+        },
+        {
+          "title": "Fruits transformés",
+          "count": 20
+        },
+        {
+          "title": "Noix et graines",
+          "count": 20
+        },
+        {
+          "title": "Légumes secs",
+          "count": 20
+        },
+        {
+          "title": "Riz et féculents",
+          "count": 20
+        },
+        {
+          "title": "Pains et tartines",
+          "count": 20
+        },
+        {
+          "title": "Petit déjeuner",
+          "count": 20
+        },
+        {
+          "title": "Laits et œufs",
+          "count": 20
+        },
+        {
+          "title": "Légumes du marché",
+          "count": 20
+        },
+        {
+          "title": "Yaourts et fromages",
+          "count": 20
+        },
+        {
+          "title": "Poissons et conserves",
+          "count": 20
+        },
+        {
+          "title": "Viandes et charcuteries",
+          "count": 20
+        },
+        {
+          "title": "Soupes et condiments",
+          "count": 20
+        },
+        {
+          "title": "Chocolats et desserts glacés",
+          "count": 20
+        },
+        {
+          "title": "Boissons et jus",
+          "count": 10
+        },
+        {
+          "title": "Alcool et portions",
+          "count": 10
+        }
+      ],
+      "relatedFoods": 453
+    },
+    "additives": {
+      "total": 638,
+      "directRoles": 508,
+      "roles": 525,
+      "jecfa": 332,
+      "efsa": 153
+    },
+    "apkHash": "c64453fcb20a559e3e2e363fe7e063602cf9eac0937a51a32c69392cf55c6d10"
+  },
+  "report": {
+    "Ciqual": {
+      "total": 3484,
+      "noted": 2828,
+      "allEight": 2717,
+      "withNova": 0,
+      "withAllergens": 0,
+      "withTraces": 0,
+      "withAdditives": 0,
+      "withDegree": 44,
+      "availability": {
+        "Énergie": 3339,
+        "Lipides": 3449,
+        "dont acides gras saturés": 3228,
+        "Glucides": 3280,
+        "dont sucres": 3056,
+        "Fibres": 3369,
+        "Protéines": 3451,
+        "Sel": 3292,
+        "Alcool pur": 3467,
+        "Vitamine C": 2371,
+        "Calcium": 2699,
+        "Fer": 2647,
+        "Potassium": 2617,
+        "Magnésium": 2585,
+        "Phosphore": 2540,
+        "Chlorure": 1544,
+        "Sodium": 3078,
+        "Manganèse": 2383,
+        "Cuivre": 2462,
+        "Zinc": 2571,
+        "Sélénium": 2093,
+        "Iode": 2108,
+        "Vitamine A": 1922,
+        "Bêta-carotène": 2036,
+        "Vitamine D": 2041,
+        "Vitamine E": 590,
+        "Vitamine K": 1574,
+        "Vitamine B1": 2499,
+        "Vitamine B2": 2484,
+        "Vitamine B3": 2527,
+        "Vitamine B5": 2321,
+        "Vitamine B6": 2536,
+        "Vitamine B12": 2148,
+        "Vitamine B9": 1523,
+        "Biotine": 0,
+        "Cholestérol": 2557,
+        "Oméga-3": 0,
+        "Oméga-6": 0
+      }
+    },
+    "FCÉN": {
+      "total": 4138,
+      "noted": 4138,
+      "allEight": 4138,
+      "withNova": 0,
+      "withAllergens": 0,
+      "withTraces": 0,
+      "withAdditives": 0,
+      "withDegree": 0,
+      "availability": {
+        "Énergie": 4138,
+        "Lipides": 4138,
+        "dont acides gras saturés": 4138,
+        "Glucides": 4138,
+        "dont sucres": 4138,
+        "Fibres": 4138,
+        "Protéines": 4138,
+        "Sel": 4138,
+        "Alcool pur": 3950,
+        "Vitamine C": 4055,
+        "Calcium": 4117,
+        "Fer": 4119,
+        "Potassium": 4051,
+        "Magnésium": 4017,
+        "Phosphore": 4034,
+        "Chlorure": 0,
+        "Sodium": 4138,
+        "Manganèse": 3733,
+        "Cuivre": 3988,
+        "Zinc": 4026,
+        "Sélénium": 3855,
+        "Iode": 0,
+        "Vitamine A": 4007,
+        "Bêta-carotène": 3761,
+        "Vitamine D": 3649,
+        "Vitamine E": 3492,
+        "Vitamine K": 2889,
+        "Vitamine B1": 3966,
+        "Vitamine B2": 3983,
+        "Vitamine B3": 4000,
+        "Vitamine B5": 3454,
+        "Vitamine B6": 3919,
+        "Vitamine B12": 3946,
+        "Vitamine B9": 3911,
+        "Biotine": 63,
+        "Cholestérol": 4067,
+        "Oméga-3": 1708,
+        "Oméga-6": 1707
+      }
+    },
+    "Autres OFF": {
+      "total": 90000,
+      "noted": 90000,
+      "allEight": 75874,
+      "withNova": 87210,
+      "withAllergens": 61042,
+      "withTraces": 35296,
+      "withAdditives": 48078,
+      "withDegree": 0,
+      "availability": {
+        "Énergie": 90000,
+        "Lipides": 89985,
+        "dont acides gras saturés": 90000,
+        "Glucides": 89954,
+        "dont sucres": 90000,
+        "Fibres": 75917,
+        "Protéines": 89987,
+        "Sel": 90000,
+        "Alcool pur": 43449,
+        "Vitamine C": 43421,
+        "Calcium": 44541,
+        "Fer": 43961,
+        "Potassium": 42737,
+        "Magnésium": 43310,
+        "Phosphore": 43024,
+        "Chlorure": 21347,
+        "Sodium": 90000,
+        "Manganèse": 42778,
+        "Cuivre": 42742,
+        "Zinc": 42941,
+        "Sélénium": 40906,
+        "Iode": 39893,
+        "Vitamine A": 41310,
+        "Bêta-carotène": 39706,
+        "Vitamine D": 41020,
+        "Vitamine E": 43221,
+        "Vitamine K": 1801,
+        "Vitamine B1": 41263,
+        "Vitamine B2": 41292,
+        "Vitamine B3": 41695,
+        "Vitamine B5": 41465,
+        "Vitamine B6": 41914,
+        "Vitamine B12": 39933,
+        "Vitamine B9": 39758,
+        "Biotine": 216,
+        "Cholestérol": 42447,
+        "Oméga-3": 159,
+        "Oméga-6": 56
+      }
+    },
+    "Alcools OFF": {
+      "total": 10000,
+      "noted": 10000,
+      "allEight": 880,
+      "withNova": 5342,
+      "withAllergens": 4795,
+      "withTraces": 496,
+      "withAdditives": 886,
+      "withDegree": 4943,
+      "availability": {
+        "Énergie": 2312,
+        "Lipides": 1961,
+        "dont acides gras saturés": 1907,
+        "Glucides": 1993,
+        "dont sucres": 2110,
+        "Fibres": 1179,
+        "Protéines": 1967,
+        "Sel": 2232,
+        "Alcool pur": 4943,
+        "Vitamine C": 845,
+        "Calcium": 845,
+        "Fer": 843,
+        "Potassium": 844,
+        "Magnésium": 843,
+        "Phosphore": 843,
+        "Chlorure": 20,
+        "Sodium": 2232,
+        "Manganèse": 556,
+        "Cuivre": 556,
+        "Zinc": 843,
+        "Sélénium": 551,
+        "Iode": 552,
+        "Vitamine A": 553,
+        "Bêta-carotène": 552,
+        "Vitamine D": 553,
+        "Vitamine E": 843,
+        "Vitamine K": 1,
+        "Vitamine B1": 570,
+        "Vitamine B2": 570,
+        "Vitamine B3": 570,
+        "Vitamine B5": 552,
+        "Vitamine B6": 842,
+        "Vitamine B12": 552,
+        "Vitamine B9": 552,
+        "Biotine": 0,
+        "Cholestérol": 844,
+        "Oméga-3": 0,
+        "Oméga-6": 0
+      }
+    }
+  }
+}

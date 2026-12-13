@@ -1,0 +1,316 @@
+#Fruits frais|Les mesures portent sur la partie comestible. Le poids d’une peau ou d’un noyau peut modifier le résultat si vous pesez le fruit entier.
+13039 13037 5 Pomme ou poire au goûter ?|Une poire fondante peut sembler moins fibreuse qu’une pomme croquante. Pour comparer ce que l’on mange réellement, gardez la peau des deux fruits dans le calcul.
+13122 13121 5 Une Granny Smith avec ou sans peau|Les deux fiches concernent la même variété. L’écart donne un repère pour une tarte aux pommes, sans isoler exactement l’effet de l’épluchage.
+13034 13021 9 L’orange a-t-elle le monopole de la vitamine C ?|Le kiwi se mange souvent à l’unité et l’orange en quartiers. Pesez la chair de chacun avant de transposer le résultat à votre petit déjeuner.
+13024 13034 4 Deux petits agrumes ou une orange ?|Le nombre de fruits est un mauvais étalon. Retirez les écorces, puis ajustez les masses pour comparer les sucres de deux collations.
+13005 13039 12 Le potassium dans le sac de sport|La banane et la pomme se transportent facilement. Leur teneur en potassium est un critère parmi d’autres, à distinguer de l’énergie disponible pour une même masse.
+13014 13015 5 Fraises et framboises dans un coulis|Le tableau concerne les fruits entiers. Si vous passez le coulis au tamis pour retirer les pépins, une partie des fibres reste dans la passoire.
+13007 13028 9 Cassis et myrtilles sous la même couleur|Deux baies très foncées peuvent fournir des quantités de vitamine C différentes. Pour un bol de fromage blanc, essayez une garniture de 40 g.
+13019 13029 4 L’acidité révèle-t-elle la teneur en sucres ?|La groseille et la mûre n’offrent pas le même équilibre entre acidité et douceur. Pour une salade de fruits, comparez les sucres avant de décider de sucrer davantage.
+13026 13036 0 Melon ou pastèque en entrée|Une tranche de pastèque garde une large écorce. Évaluez les cubes servis à table et comptez séparément le jambon ou le fromage qui les accompagne.
+13025 13002 4 Mangue et ananas dans une salsa|Une salsa de fruits se sert souvent à la cuillère. Ramenez chaque ingrédient à 30 g pour estimer sa part de sucres dans un accompagnement salé.
+13043 13399 3 Pêche ou nectarine dans une salade ?|Pour remplacer une pêche par une nectarine, comparez les glucides des quartiers dénoyautés. Le poids du noyau ne fait pas partie de la recette.
+13045 13044 4 Raisin noir et raisin blanc à la loupe|La couleur seule ne classe pas tous les cépages. Le raisin blanc choisi ici est une variété à gros grain, ce qui compte quand on sert une grappe.
+13027 13041 5 Mirabelles et reines-claudes en tarte|Une dizaine de mirabelles et dix reines-claudes ne garnissent pas la même surface. Pesez les demi-fruits pour comparer leurs fibres avant cuisson.
+13009 13067 9 Citron jaune ou vert dans une vinaigrette|La table décrit la chair. Si votre vinaigrette ne contient que du jus filtré, son apport en vitamine C ne se déduit pas exactement de ces deux valeurs.
+13016 13018 5 Grenade et passion avec leurs graines|Dans un dessert, le poids réellement utilisé dépend de la pulpe et des graines retenues. Une garniture de 20 g est facile à comparer avec le curseur.
+13083 13035 9 Goyave et papaye au petit déjeuner|Une purée de goyave filtrée et un quartier de papaye ne se comparent pas comme deux fruits crus. Les valeurs ci-dessous servent pour une assiette de fruits découpés.
+13066 13005 4 Kaki ou banane pour adoucir un bol|Les deux fruits peuvent être écrasés dans une préparation nature. Testez le poids d’une demi-banane puis celui de la pulpe de kaki que vous emploieriez.
+13040 13034 4 Pomelo et orange en quartiers|Un goût amer peut masquer une présence de sucres. Ces deux fiches décrivent des agrumes pelés, avant tout ajout éventuel de cassonade.
+13028 13132 9 Myrtilles du marché ou du congélateur ?|Les lots analysés ne sont pas les mêmes avant et après congélation. Utilisez l’écart pour comparer les deux options disponibles, sans en déduire une perte due au froid.
+13015 13136 5 Framboise fraîche ou surgelée pour un porridge|Pour une garniture qui inclut le jus de décongélation, pesez le tout. Si vous jetez le jus, la répartition des constituants dans le bol change.
+#Fruits transformés|Les recettes en pot et les fruits au sirop varient selon le fabricant. Vérifiez le poids égoutté et la liste des ingrédients.
+13000 13001 4 L’abricot sec dans une poignée de fruits|Le séchage retire de l’eau. Les sucres se retrouvent dans une masse plus petite. Comparez ensuite le poids de quelques oreillons secs à celui de deux fruits frais.
+13012 13013 5 Figue fraîche ou sèche sur du pain ?|Une fine tranche de figue sèche occupe peu de place. Pour mesurer la différence de fibres sur une tartine, essayez 15 g de figue sèche et 50 g de fraîche.
+13395 13046 0 Du raisin à la poignée de raisins secs|La même masse de raisins secs tient dans un volume plus petit. Pour un muesli, le poids des raisins ajoutés change souvent davantage le calcul que leur variété.
+13005 13089 3 La banane séchée dans un mélange randonnée|La table distingue la banane sèche des chips de banane frites. Sur un sachet, cherchez une huile dans les ingrédients avant d’appliquer ces valeurs.
+13039 13111 5 Rondelles de pomme séchée ou quartiers frais|L’eau retirée modifie le poids du fruit. Faites varier les deux masses pour voir combien de fibres apportent quelques rondelles par rapport à une pomme.
+13042 13119 12 Le pruneau après réhydratation|Un pruneau qui absorbe de l’eau pèse plus lourd. Si vous mangez aussi le liquide de cuisson, la fiche du fruit seul ne couvre pas toute la préparation.
+13001 13623 0 Abricot sec et abricot moelleux|Le mot « moelleux » décrit une texture. Pour une garniture de semoule, comparez l’énergie à poids égal puis pesez les morceaux que vous ajoutez.
+13113 13178 4 Canneberges fraîches et séchées|Le séchage et la recette peuvent tous deux changer la concentration en sucres. Sur le paquet, regardez si du sucre ou un sirop figure parmi les ingrédients.
+13038 13151 4 Que change une compote allégée ?|L’allégement se mesure par rapport à une recette de référence. Ici, les moyennes donnent un ordre de grandeur à vérifier sur deux pots du même poids.
+13038 13187 4 Purée de pommes et compote classique|Même sans ajout, la pomme contient des sucres. Pour comprendre l’écart entre deux gourdes, associez la ligne des sucres à la liste des ingrédients.
+13039 13038 5 Croquer une pomme ou ouvrir une gourde|La pomme de référence conserve sa peau. La recette de la compote peut comporter un épluchage et un tamisage, deux différences à garder en tête pour les fibres.
+13175 13176 0 La pomme au four et la pomme à l’eau|Après cuisson, les deux préparations peuvent retenir des quantités d’eau différentes. Le calcul porte sur la chair cuite, avant toute garniture de beurre ou de miel.
+13204 13205 4 Compote de pêche ou d’abricot au dessert|Le parfum du pot ne dit pas quelle fraction des sucres vient du fruit. Comparez deux portions du même poids, puis regardez les ingrédients.
+13206 13203 4 La rhubarbe entre casserole et compote|La rhubarbe est souvent associée à un ingrédient sucrant. Pour retrouver votre recette, pesez séparément les tiges cuites et le sucre ajouté.
+13716 13718 4 Ananas dans son jus ou au sirop léger|Le liquide de couverture change la recette. Vérifiez dans le nom des fiches si les morceaux sont égouttés, puis adaptez le calcul au contenu de la coupe.
+13712 13713 3 Abricots en conserve et liquide de couverture|Pour une tarte, les oreillons sont généralement égouttés. Pour un dessert à la cuillère, une partie du sirop peut rester. Sélectionnez le poids correspondant à chaque usage.
+13730 13731 0 Une pêche au sirop se pèse comment ?|Le poids net de la conserve comprend du liquide. Repérez la masse égouttée si vous déposez seulement les demi-pêches sur un fond de tarte.
+13734 13735 4 Poire au sirop dans un gâteau|Une partie du sirop peut servir à imbiber le biscuit. Pour compter les sucres, distinguez les morceaux seuls et le mélange avec leur liquide.
+13002 13716 9 Ananas frais ou en boîte dans une salade|La variété, le traitement thermique et le jus de couverture peuvent varier ensemble. Cette comparaison de vitamine C ne mesure pas uniquement l’effet de la mise en boîte.
+13134 13705 5 Salade de fruits maison et cocktail en boîte|Le mélange de fruits influence les fibres autant que la présentation. Si vous composez votre salade, pesez chaque fruit pour obtenir un résultat plus précis.
+#Noix et graines|Les quantités indiquées concernent les graines ou les cerneaux comestibles. Une poignée varie selon la taille des morceaux.
+15000 15004 13 Amandes et noisettes dans le granola|Le croquant vient de deux fruits différents. Pour comparer leur magnésium dans un granola, mesurez la part qui revient à chaque bol après avoir mélangé les ingrédients.
+15005 15026 1 Noix de Grenoble ou noix de pécan ?|Le cerneau de noix et la noix de pécan se ressemblent. La ligne des lipides donne leur quantité totale, sans préciser ici le détail des acides gras.
+15001 15002 7 Le sel dans la coupelle de cacahuètes|Une petite portion renouvelée plusieurs fois change vite le total. Pesez la coupelle avant de la servir et estimez la part consommée par personne.
+15044 15009 7 Pistaches avec ou sans sel ajouté|Une balance qui inclut les coques surestime la quantité mangée. Faites le calcul avec les amandes de pistache seules, surtout pour les grands sachets.
+15019 15054 7 Noix de cajou pour un wok|Si votre recette contient déjà de la sauce soja, comparez le sel des deux garnitures avant de choisir la quantité de sauce.
+15010 15035 10 Le calcium du sésame décortiqué|La présence de l’enveloppe distingue ces graines. La table donne le calcium contenu dans le sésame, sans quantifier la fraction que votre organisme absorbera.
+15011 15064 13 Graines de tournesol ou de courge sur une soupe|Pour une cuillère de graines, la quantité de magnésium se lit à une échelle bien différente de 100 g. Essayez une garniture de 10 g.
+15034 15047 5 Chia et lin dans un bol humide|Le chia gonfle au contact du liquide. Pour comparer les fibres, pesez les graines sèches avant de les incorporer au lait ou au yaourt.
+15000 15041 5 L’amande émondée dans la pâtisserie|La fine peau brune disparaît lors de l’émondage. Les moyennes permettent de comparer deux poudres maison si elles sont faites uniquement des amandes indiquées.
+15004 15033 0 Noisettes grillées sur un dessert|À la poêle, les noisettes peuvent perdre un peu d’eau. Si vous ajoutez du caramel, sa contribution vient en plus de celle des noisettes grillées.
+15006 15007 2 Coco fraîche et copeaux secs|Une cuillère de copeaux secs ne pèse pas autant qu’une poignée de chair fraîche. Dans un dessert, mesurez la garniture pour comparer les graisses saturées.
+15020 15021 3 Châtaignes à l’eau ou grillées|La chair peut absorber ou perdre de l’eau selon la préparation. Pour une farce, le bon repère est le poids des châtaignes déjà cuites et pelées.
+15020 15000 1 Pourquoi distinguer châtaigne et amande ?|Dans une crème maison, les deux ingrédients n’ont pas la même place entre glucides et lipides. Commencez par les lipides puis comparez les glucides dans le tableau.
+15025 15005 6 Pesto aux pignons ou aux noix|Chiffrer les protéines des graines aide à comparer deux variantes. Pour une portion de pesto, divisez leur poids initial par le nombre d’assiettes.
+15008 15004 11 Le fer des noix du Brésil|La teneur moyenne peut varier fortement d’une provenance à l’autre. Une mesure par 100 g ne constitue pas un conseil sur le nombre de noix à consommer.
+15027 15026 2 Macadamia et pécan dans un cookie|Comparez les graisses saturées apportées par les éclats de noix. Le beurre et le chocolat éventuels restent à ajouter au calcul pour le biscuit complet.
+15202 15203 6 Purée de cacahuète ou tahin en sauce|Les deux pâtes s’allongent avec de l’eau. La dilution change la teneur par cuillère, tandis que le poids initial de pâte fixe sa contribution en protéines.
+15063 15064 6 Chanvre ou courge pour parsemer une salade|La graine de chanvre est ici décortiquée. Utilisez des graines de courge prêtes à manger pour que la masse comparée ne comprenne aucune enveloppe jetée.
+15042 15062 7 Amandes salées ou goût fumé|Un parfum fumé peut modifier la perception du sel. Sur deux sachets de même taille, vérifiez la teneur indiquée puis adaptez-la à votre portion.
+15053 15057 4 Cacahuètes grillées ou aromatisées|Une poudre d’aromatisation peut contenir des sucres. Vérifiez la liste des ingrédients pour identifier ce qui s’ajoute à la cacahuète elle-même.
+#Légumes secs|Les valeurs des aliments secs concernent le produit avant préparation. Les masses cuites incluent l’eau retenue. La table ne fournit pas un rendement universel de cuisson.
+20359 20360 6 Combien de lentilles après cuisson ?|Pesez les lentilles avant et après cuisson dans votre casserole. Reportez ces deux poids pour comparer les protéines du lot, puis divisez par le nombre de parts.
+20501 20502 5 Haricots blancs secs et cuits|Une recette peut annoncer un poids de haricots secs, une autre un poids cuit. Avant de comparer leurs fibres, vérifiez à quel stade chaque poids a été mesuré.
+20525 20503 0 Le haricot rouge dans un chili|L’énergie du haricot sec paraît concentrée. Quand le chili est prêt, utilisez le poids cuit et comptez à part les autres ingrédients, notamment l’huile.
+20516 20507 3 Pois chiches et poids de trempage|Le poids après trempage est une étape intermédiaire. Les deux fiches décrivent le départ à sec et le résultat cuit, ce qui aide à choisir une base pour le houmous.
+20515 20506 6 Pois cassés dans une soupe épaisse|Une soupe retient le liquide ajouté. Pour estimer les protéines venant des pois, partez du poids sec de la recette et du nombre de bols obtenus.
+20518 20500 5 Fèves sèches pour une purée|Une purée peut être passée au moulin pour retenir les peaux. Dans ce cas, les fibres mesurées sur la fève entière cuite deviennent un repère approximatif.
+20585 20587 11 Le fer des lentilles vertes après cuisson|Le changement de masse influe sur la concentration de fer. Comparer deux portions du même poids ne permet pas de mesurer la perte de fer de toute la casserole.
+20535 20589 0 Lentilles corail dans un dal|Pour un dal maison, partez du poids des lentilles sèches avant d’ajouter eau, bouillon et lait de coco. La fiche cuite aide si vous utilisez un reste déjà préparé.
+20587 20588 5 Lentilles vertes et blondes en salade|Choisir une lentille pour sa tenue à la cuisson est une chose. Pour les fibres, comparez deux salades avec la même masse de lentilles égouttées.
+20587 20589 6 Lentilles vertes ou corail pour une galette|La corail donne une texture plus fondante. Comparez les protéines de la base cuite, puis ajoutez celles de l’œuf ou de la farine qui servent de liant.
+20360 20510 7 Lentilles en boîte déjà cuisinées|Les lentilles cuisinées peuvent contenir un jus assaisonné. Lisez sur la boîte si la valeur en sel s’applique au plat entier ou aux lentilles égouttées.
+20502 20511 7 Haricots blancs de placard|À la maison, le sel dépend de l’eau de cuisson et de l’assaisonnement. Pour la conserve, la table retient un produit égoutté. Le liquide servi en plus change le bilan.
+20503 20524 6 Haricots rouges en salade minute|Une boîte égouttée donne une masse prête à servir. Comparez ses protéines à celles de haricots cuits maison en prenant le poids de la portion réellement ajoutée.
+20507 20532 7 Le sel des pois chiches pour le houmous|Si vous incorporez du liquide de conserve pour assouplir la purée, la valeur des pois chiches égouttés ne suffit plus. Regardez aussi le sel du tahin.
+20513 20508 5 Flageolets en garniture|Pour passer d’une boîte à une cuisson maison, partez du poids de flageolets égouttés qui tient dans votre assiette. Les fibres sont calculées sur cette base.
+20502 20503 12 Haricots blancs ou rouges dans un minestrone|Une soupe réunit plusieurs sources de potassium. Ce face-à-face permet de quantifier uniquement la part venant des haricots choisis.
+20507 20360 11 Pois chiches et lentilles dans un bol végétal|La table mesure le fer contenu dans les deux bases cuites. La quantité réellement absorbée dépend aussi de la composition du reste du repas.
+20506 20360 5 Soupe de pois cassés ou de lentilles|L’épaisseur du velouté dépend de la quantité d’eau. Pour isoler les fibres des légumes secs, comparez-les cuits avant de mixer et de diluer.
+20500 20507 3 Fèves et pois chiches en mezzé|Sur une table de mezzés, les accompagnements se servent en petites quantités. Testez 60 g de chaque légume sec pour lire les glucides de la base.
+20531 20503 6 Haricot mungo et haricot rouge|La fiche du mungo décrit la graine cuite. Les pousses parfois appelées germes de soja sont une autre préparation, avec leur propre teneur en protéines.
+#Riz et féculents|L’eau de cuisson modifie le poids final. Pour une recette collective, divisez l’apport du lot par le nombre de portions réellement servies.
+9103 9104 5 Riz complet et riz blanc en accompagnement|Les deux riz sont cuits sans sel ajouté. Une fois la garniture servie, regardez la contribution des fibres avant d’ajouter légumes ou lentilles.
+9100 9104 0 Riz cru sur le paquet, cuit dans le bol|Une balance permet de retrouver le rendement de votre cuisson. Pour une portion individuelle, saisissez la masse sèche puis celle du riz une fois égoutté.
+9102 9103 13 Quel magnésium dans le riz complet ?|Si vous préparez du riz pour plusieurs jours, pesez la totalité après cuisson. Comparez au poids du paquet utilisé pour comprendre la différence de concentration.
+9124 9125 3 Riz thaï ou basmati pour un curry|La forme des grains change le poids d’une louche. Pesez le riz seul, avant la sauce, pour comparer les glucides dans deux assiettes.
+9111 9110 6 Riz sauvage ou riz rouge dans une salade|La couleur et la longueur du grain donnent peu d’indications sur les protéines. Dans un mélange moitié-moitié, comptez la moitié du poids pour chaque variété.
+9113 9103 5 Où se situe le riz semi-complet ?|Le nom suggère une étape intermédiaire. Les teneurs en fibres des lots de référence permettent de vérifier ce que représente la différence dans un bol.
+9341 9104 6 Quinoa ou riz blanc pour une lunchbox|En changeant de base, vous modifiez les protéines de la portion. Le calcul concerne la céréale ou la graine cuite, avant les œufs ou le tofu éventuels.
+9340 9341 11 Du quinoa sec au quinoa cuit|Le fer se compare sur la portion que vous allez manger. Pour une salade préparée à l’avance, utilisez la masse du quinoa refroidi et égoutté.
+9322 9691 5 Orge perlée et boulgour dans un taboulé|Les deux grains ont des textures différentes après cuisson. Comparez leurs fibres à quantité servie égale avant de les mêler aux herbes.
+9615 9685 3 Polenta crémeuse ou couscous complet|Une polenta souple contient beaucoup de liquide. Si vous la laissez épaissir longtemps, sa concentration en glucides peut s’éloigner de la moyenne indiquée.
+9810 9811 0 Les pâtes doublent-elles toujours de poids ?|La forme et la durée de cuisson changent le rendement. Relevez les poids avant et après égouttage plutôt que d’utiliser un multiplicateur fixe.
+9811 9871 5 Des pâtes complètes dans la même sauce|Conservez la même quantité de sauce pour isoler l’effet du choix des pâtes. Les deux valeurs sont relevées après cuisson, sans ajout de sel.
+9816 9822 6 Aux œufs, fraîches ou sèches ?|Au rayon frais, les pâtes contiennent déjà de l’eau. Les deux fiches cuites rendent la comparaison des protéines plus pertinente que les poids des paquets.
+9875 9811 3 Riz et maïs dans des pâtes sans gluten|La mention sans gluten indique une caractéristique de la recette. Pour les glucides, examinez les chiffres des deux bases cuites séparément.
+9901 9903 6 Les vermicelles de soja et de riz|Le mot soja peut faire penser à la graine entière. Vérifiez la quantité de protéines du vermicelle cuit et la présence éventuelle d’amidon dans sa composition.
+4003 4102 5 Patate douce ou pomme de terre ?|Le goût doux n’indique pas la teneur en fibres. Pesez les morceaux cuits placés dans l’assiette, sans compter la peau si vous l’écartez.
+4002 4015 1 Au four ou à la poêle pour les pommes de terre|La version poêlée inclut une matière grasse. Si vous versez aussi de l’huile sur la plaque du four, tenez compte de celle qui reste sur les morceaux.
+4030 4032 1 Une même envie de frites, deux cuissons|Ces frites surgelées sont décrites après préparation. Une teneur donnée sur un emballage pour le produit encore surgelé peut différer du résultat dans l’assiette.
+4017 4018 7 Purée en flocons ou faite maison|Les deux préparations contiennent du lait et de la matière grasse. Pour comparer le sel, la version maison retenue ici est cuisinée sans en ajouter.
+54034 53503 3 Manioc et igname en accompagnement|Les valeurs concernent les racines cuites. Si vous préparez une purée, le poids du lait ou du bouillon s’ajoute à celui de la base féculente.
+#Pains et tartines|Les tranches, galettes et petits pains ont des poids différents. Le curseur permet de comparer un nombre de pièces en utilisant leur masse réelle.
+7001 7110 5 La baguette blanche et le pain complet|Pour composer un sandwich, pesez la portion de pain que vous ouvrez en deux. La quantité de fibres dépend du poids autant que de la farine utilisée.
+7002 7007 7 Levain ou tradition chez le boulanger|Le mode de fermentation et le nom du pain ne donnent pas sa teneur exacte en sel. Les moyennes aident à poser la question pour votre baguette habituelle.
+7001 7004 0 Le grille-pain change-t-il les calories ?|Quand une tranche grille, elle peut perdre de l’eau. Comparez son poids avant et après passage au grille-pain pour interpréter l’énergie rapportée à 100 g.
+7010 7110 5 Le pain bis face à l’intégral|La couleur de la mie ne suffit pas pour estimer les fibres. Comparez les valeurs par tranche, particulièrement si l’un des pains est plus dense.
+7098 7110 1 Pain aux graines ou pain complet|Une garniture de graines apporte aussi des lipides. La comparaison permet de distinguer la recette enrichie en graines du degré de raffinage de la farine.
+7100 7099 7 Pain de campagne emballé ou à la coupe|Pour une tartine salée, comptez d’abord le sel du pain. La garniture de fromage ou de charcuterie apporte sa propre contribution.
+7106 7125 5 Deux pains au seigle différents|Le seigle peut être associé au froment. Consultez la composition pour savoir quelles farines entrent dans le pain que vous comparez au seigle complet.
+7109 7111 6 Pain de mie complet avec ou sans croûte|Retirer la croûte change la masse d’une tranche. Pour deux croque-monsieur de même taille, calculez les protéines avec le poids de pain réellement utilisé.
+7117 7200 4 Pain de mie sans sucres ajoutés|Des sucres peuvent être mesurés même quand la recette n’en ajoute pas. La ligne des sucres totaux et la liste des ingrédients répondent à deux questions différentes.
+7201 7109 5 Les fibres du pain de mie sans croûte|À présentation identique, la recette blanche et la recette complète restent différentes. Pour un club sandwich, multipliez la masse d’une tranche par trois.
+7115 7110 5 Pain au son et pain intégral|Le son peut être incorporé séparément à la pâte. Pour savoir ce que cela représente, comparez les fibres d’une portion habituelle de chacun.
+7180 7258 0 Pita ou bagel pour un déjeuner nomade|Une pita fine et un bagel compact peuvent avoir des diamètres proches. Le poids de chaque pièce est un meilleur point de départ pour comparer l’énergie.
+7170 7259 7 Du panini au pain à burger|Dans ces sandwiches, les sauces peuvent attirer toute l’attention. Calculez la part de sel du pain seul avant de choisir la garniture.
+7256 7257 5 Les deux versions du muffin anglais|Le muffin anglais se coupe souvent en deux pour être grillé. Additionnez le poids des deux faces si vous mangez la pièce entière.
+7300 7340 5 Biscottes classiques ou complètes|Pour un petit déjeuner de trois biscottes, utilisez le poids total des trois. Le bénéfice éventuel en fibres dépend de la taille des pièces.
+7300 7310 7 Biscotte sans sel ajouté au petit déjeuner|Associez le résultat à la garniture que vous utilisez. Un beurre demi-sel ou un fromage modifie le total de la tartine.
+7301 7300 4 Qu’apporte le côté brioché d’une biscotte ?|La recette briochée peut inclure des ingrédients sucrants. Regardez la quantité de sucres avant de compter la confiture.
+7352 7354 0 Galettes de riz et de maïs soufflé|Le soufflage donne du volume à une faible masse. Comparez une galette de chaque paquet en divisant le poids net par le nombre de pièces.
+7813 7815 6 Tortilla de maïs ou de blé pour un wrap|Les galettes changent de diamètre selon les marques. Pour un wrap garni de la même façon, ajustez la masse du support avant de lire les protéines.
+7432 38500 7 Croûtons nature ou à l’ail dans la soupe|Une poignée de croûtons assaisonnés ajoute du sel au bol. Essayez 15 g pour évaluer cet ajout en plus du potage.
+#Petit déjeuner|Les chiffres portent sur les aliments seuls. Le lait, le yaourt et les garnitures ajoutées peuvent être comptés séparément dans leurs propres fiches.
+32140 32004 4 Flocons d’avoine ou muesli prêt à servir|La fiche du muesli représente une recette moyenne. Si vous composez le vôtre, commencez par l’avoine et ajoutez séparément la part des fruits secs.
+32140 9313 0 Porridge et flocons avant cuisson|L’eau ou le lait change la masse du bol. Pour lire l’énergie des céréales seules, utilisez d’abord le poids des flocons secs versés dans la casserole.
+32005 32014 11 Le fer des pétales de maïs enrichis|Deux paquets de pétales nature peuvent présenter des profils différents. Vérifiez la mention d’enrichissement et la quantité de fer déclarée par portion.
+32006 32012 4 Riz soufflé nature ou chocolaté|Le volume d’un bol de riz soufflé varie selon son enrobage. Pour isoler les sucres de la recette, pesez les céréales avant le lait.
+32014 32107 4 Le glaçage des pétales de maïs|Une fine couche sucrée est répartie sur chaque pétale. Faites le calcul avec la quantité habituellement versée, puis regardez les ingrédients du glaçage.
+32108 32113 1 Muesli croustillant ou floconneux|Les amas croustillants et les flocons libres n’ont pas la même recette. Les fruits à coque et les matières grasses ajoutées peuvent peser dans le total lipidique.
+32139 32141 11 Muesli et enrichissement en minéraux|Le fer peut venir des ingrédients ou d’un enrichissement. Pour connaître son origine dans votre bol, lisez aussi la liste de la recette.
+32110 32113 5 Les fibres de deux mueslis aux fruits|Les vitamines ajoutées ne renseignent pas sur les fibres. La proportion de céréales, de fruits et de graines peut varier entre ces deux mélanges.
+32140 32014 6 Avoine et pétales de maïs pour la base du bol|Les protéines du lait s’ajoutent à celles des céréales. Gardez le même lait des deux côtés pour observer l’écart propre aux céréales.
+32140 32006 5 Un bol léger ou une portion pesée ?|Le riz soufflé occupe vite le bol. Pour comparer ses fibres à celles de l’avoine, essayez d’abord le même poids puis le même volume pesé.
+7615 7619 2 Croissant ordinaire et pur beurre|La dénomination renseigne sur la matière grasse utilisée. La quantité de graisses saturées dépend aussi du poids et du feuilletage de la pièce.
+7619 7650 0 Ce que change la garniture aux amandes|La garniture augmente souvent le poids du croissant. Comparez une pièce entière de chaque sorte pour tenir compte de la crème et des amandes.
+7710 7711 4 Pain au lait de boulangerie ou en sachet|Le format individuel peut varier fortement. Si le sachet contient plusieurs petits pains, rapportez son poids net au nombre d’unités.
+7711 7712 4 Des pépites dans le pain au lait|La quantité de pépites varie selon les recettes. Comparez ici les sucres du produit entier avant d’ajouter éventuellement une pâte à tartiner.
+7730 7733 1 Pain au chocolat artisanal et préemballé|La taille des barres de chocolat et le feuilletage influent sur les lipides. Les moyennes permettent de situer deux portions, sans classer toutes les boulangeries.
+7740 7742 7 Le sel caché derrière le goût de la brioche|Le goût sucré peut détourner l’attention de la ligne du sel. Pesez une tranche de brioche artisanale et une tranche prédécoupée pour voir leur contribution.
+7720 7730 4 Pain aux raisins ou pain au chocolat|La crème et les raisins participent aux sucres du premier. Pour le second, la pâte et le chocolat comptent ensemble. Comparez les pièces complètes.
+23480 7720 0 Chausson aux pommes ou pain aux raisins|Le nom du fruit ne décrit pas l’ensemble de la viennoiserie. L’énergie indiquée inclut aussi la pâte et toutes les garnitures.
+23467 7619 3 Combien pèse une poignée de chouquettes ?|Une chouquette contient beaucoup d’air. Pesez le nombre que vous mangez et comparez ses glucides à ceux d’un croissant entier.
+7719 7742 4 Panettone et brioche à partager|Une part triangulaire épaisse et une tranche de brioche se comparent mal à l’œil. Les fruits incorporés au panettone font partie du total des sucres.
+#Laits et œufs|Les références sont exprimées pour 100 g. Pour les œufs, pesez le contenu sans coquille. Les ingrédients crus sont présentés pour le calcul des recettes avant cuisson.
+19023 19041 1 Lait entier ou demi-écrémé dans un bol|Les deux références sont des laits UHT. Pour comparer les lipides, pesez la quantité de lait que vous ajoutez habituellement à vos céréales.
+19041 19050 10 Écrémage et teneur en calcium|Le nom du lait renseigne sur ses matières grasses. Pour le calcium, lisez la mesure correspondante au lieu de la déduire du taux de matière grasse.
+19023 19050 4 Les sucres du lait écrémé|Le lait nature contient notamment du lactose. Comparez les sucres des deux versions UHT pour distinguer cette ligne de celle des lipides.
+19037 19041 24 Le lait enrichi en vitamine D|Les deux laits sont demi-écrémés. Cherchez une mention de vitamine D sur la brique pour savoir quelle référence correspond à votre verre.
+19023 19024 6 Lait UHT et lait pasteurisé en cuisine|Dans une béchamel, on utilise souvent un même poids de lait entier. La comparaison porte ici sur les protéines et ne mesure pas tous les effets du traitement thermique.
+19026 19027 4 Lait concentré sucré ou sans ajout de sucre|Une cuillère de lait concentré se mélange facilement à un café. Utilisez son poids pour savoir ce qu’elle apporte en sucres avant d’ajouter du sirop.
+19021 19054 1 Les lipides du lait en poudre|Le résultat s’applique à la poudre sèche. Pour un lait reconstitué, utilisez la quantité de poudre réellement dissoute et les instructions de la boîte.
+19200 19201 2 Lait de chèvre entier ou demi-écrémé|Le taux de matière grasse change entre les versions. Si vous en faites une sauce, calculez les graisses saturées par assiette en divisant la quantité totale de lait.
+19250 19016 6 Lait de brebis et lait de vache|Le choix du lait modifie les protéines de départ d’un dessert maison. Si vous égouttez ensuite la préparation, une partie des composants passe dans le liquide.
+19270 19250 1 Deux laits pour comprendre la richesse d’une recette|Comparer les lipides du lait de bufflonne et du lait de brebis éclaire la matière première. Un fromage fini possède sa propre composition après égouttage.
+22001 22002 6 Les protéines entre blanc et jaune d’œuf|Comparer 100 g de blanc et 100 g de jaune répond à une autre question que comparer les deux parties d’un seul œuf. Pesez-les séparément après les avoir divisées.
+22000 22001 1 Que reste-t-il quand on garde le blanc ?|Une pâte à gâteau peut employer des blancs en plus des œufs entiers. Comparez les lipides apportés par le poids des ingrédients avant de les incorporer.
+22000 22050 6 Œuf de poule ou petits œufs de caille|Le nombre de pièces donne une impression trompeuse. Pesez le contenu de plusieurs œufs de caille pour le comparer à celui d’un œuf de poule.
+22060 22000 2 Les graisses saturées dans un œuf de cane|Un œuf de cane n’a pas forcément la taille de l’œuf de poule prévu par une recette. Rapportez les valeurs au poids sans coquille.
+22010 22011 0 Œuf dur et œuf poché sur une salade|Les deux fiches portent sur des œufs cuits. Si le premier est accompagné de mayonnaise ou le second de sauce, calculez ces ajouts séparément.
+22014 22010 6 À la coque ou dur pour les protéines ?|La consistance du jaune change avec la cuisson. Les données comparent les protéines d’une masse comestible équivalente, indépendamment des mouillettes.
+22500 22506 2 Du fromage dans l’omelette|La garniture fait partie du poids final de l’omelette. Pour mesurer son effet dans votre cuisine, relevez aussi le type et le poids du fromage utilisé.
+22500 22507 7 L’omelette aux lardons avant la salière|Les lardons contribuent au sel du plat. Comparez les deux recettes avant de choisir si vous souhaitez assaisonner les œufs battus.
+22508 22500 5 Champignons et fibres dans une omelette|Les champignons ajoutent une composante végétale à la recette. La quantité incorporée par personne peut varier fortement entre une omelette fine et une garniture généreuse.
+22510 22500 3 Tortilla espagnole et omelette nature|La pomme de terre modifie la part des glucides dans la tortilla. Pesez une part découpée dans le plat pour comparer deux déjeuners.
+#Légumes du marché|Les variétés, la maturité et la préparation influencent les moyennes. Deux fiches distinctes ne constituent pas une expérience contrôlée de cuisson.
+20085 20087 9 Poivron vert ou rouge dans une salade|La couleur est un indice de variété ou de maturité. Pour comparer la vitamine C, pesez les lamelles crues débarrassées du pédoncule et des graines.
+20087 20168 23 Les pigments des poivrons jaunes et rouges|La teinte d’un poivron résulte de plusieurs pigments. Le bêta-carotène présenté ici n’en représente qu’une partie.
+20087 20088 9 Poivron rouge cru et cuit|Une poêlée réduit souvent de volume. Pour rapprocher la vitamine C de ce que vous mangez, utilisez le poids de chaque préparation au moment du service.
+20019 20210 5 Faut-il compter la peau du concombre ?|Deux salades de concombre peuvent être préparées avec ou sans peau. L’écart de fibres est à rapporter au poids des rondelles après épluchage.
+20014 20116 9 Deux choux pour une salade croquante|Dans un coleslaw, la proportion de chou rouge et de chou blanc peut varier. Comparez leur vitamine C avant de compter la carotte et la sauce.
+20016 20017 5 Chou-fleur en semoule crue ou en bouquets cuits|La semoule de chou-fleur est finement coupée. Si vous gardez tous les morceaux, la référence crue sert à calculer ses fibres sans ajouter celles des autres légumes.
+20304 20350 9 Brocoli vapeur et brocoli à l’eau|Les deux fiches donnent des repères pour la vitamine C du brocoli prêt à servir. La durée de cuisson de votre propre recette peut modifier le résultat.
+20027 20059 11 Un saladier ou une poêlée d’épinards|Les feuilles prennent moins de place une fois cuites. Comparez le fer d’une petite poignée crue et le poids d’une garniture cuite, plutôt que leur seul volume.
+20030 20062 7 Haricots verts et sel de la conserve|Le liquide de la boîte ne figure pas dans le poids égoutté. Vérifiez le sel indiqué sur le bocal si vous ajoutez ces haricots à une salade composée.
+20049 20066 3 Maïs en épi et maïs égoutté|La rafle reste dans l’assiette. Pour comparer les glucides des deux présentations, pesez uniquement les grains détachés de l’épi.
+20009 20353 23 La couleur de la carotte après cuisson|Le bêta-carotène est mesuré dans les deux préparations. Les quantités présentes et les quantités absorbées par le corps répondent à des questions différentes.
+20091 20003 4 Betterave râpée ou cuite dans une salade|La vinaigrette peut comporter un ingrédient sucré. Regardez d’abord les sucres de la betterave seule, puis ceux de la sauce.
+20026 20031 5 Barquettes d’endive ou feuilles de laitue|Une feuille d’endive épaisse peut porter davantage de garniture. Pesez les feuilles seules pour mesurer leur contribution en fibres à l’apéritif.
+20099 20200 9 Mâche ou iceberg pour la vitamine C|Un petit saladier de mâche et une poignée d’iceberg n’ont pas la même densité. Ajustez les poids pour connaître la vitamine C de chaque base.
+20239 20238 4 Oignon jaune et oignon rouge à cru|Une saveur plus piquante peut masquer la douceur. Pour une salsa ou une vinaigrette, essayez une petite quantité d’oignon finement émincé.
+20045 20089 5 Radis rose et radis noir en rondelles|Le nombre de rondelles dépend du diamètre de la racine. Le calcul des fibres est plus simple à partir du poids après retrait des fanes.
+20277 20299 6 Asperges blanches ou vertes dans une entrée|La partie fibreuse du pied peut être écartée. Basez la comparaison des protéines sur les asperges cuites dressées dans l’assiette.
+20172 20276 4 Tomates cerises ou tomate ronde ?|Une tomate entière et plusieurs tomates cerises peuvent avoir le même poids. Pour un apéritif, comparez les sucres du nombre de pièces effectivement servi.
+20189 20256 1 Tomates séchées en sachet ou à l’huile|Une tomate conservée dans l’huile peut en retenir après égouttage. Si vous utilisez l’huile du bocal pour la sauce, ajoutez cette quantité séparément.
+20096 20357 3 Potiron et potimarron en velouté|L’épaisseur du velouté dépend aussi de la quantité de bouillon. Comparez les glucides de la chair cuite avant d’ajouter eau, crème ou pommes de terre.
+#Yaourts et fromages|Les teneurs en matière grasse et l’égouttage changent selon la recette. Vérifiez le poids du pot ou de la part de fromage avant de comparer.
+19593 19599 4 Que sucre-t-on dans le yaourt nature ?|Le yaourt nature contient déjà des sucres issus du lait. La comparaison avec la version sucrée montre un écart de sucres totaux, sans fournir la recette exacte.
+19594 19598 2 Un yaourt à 0 % ou à la crème|Les deux pots sont nature. Pour les graisses saturées, vérifiez la portion entière du pot si les formats diffèrent entre les deux gammes.
+19860 19593 6 Le yaourt à la grecque pour les protéines|Le nom grec recouvre des recettes différentes selon les fabricants. Utilisez la teneur de votre pot si elle diffère de la moyenne pour un yaourt nature.
+19554 19556 10 Yaourt de brebis ou de chèvre|Pour comparer le calcium, gardez en tête la masse de chaque pot. Le type de lait et la recette du fabricant changent simultanément.
+19644 19646 6 Fromage blanc à 0 % ou à 3 %|Un pourcentage de matière grasse ne mesure pas les protéines. Pour un bol aux fruits, comparez la base laitière avant d’ajouter la garniture.
+19646 19711 1 Deux fromages blancs pour une sauce froide|La texture du fromage blanc intervient dans le choix d’une sauce aux herbes. Divisez la masse du pot entre les convives pour estimer les lipides par part.
+19648 19646 10 Fromage blanc enrichi et calcium|La mention d’enrichissement concerne ici la vitamine D. Vérifiez séparément le calcium de ces deux fromages blancs de teneur en matières grasses comparable.
+19646 19593 10 Yaourt ou fromage blanc pour le calcium ?|Un bol de fromage blanc servi à la cuillère peut dépasser le poids d’un pot de yaourt. Essayez les deux quantités consommées au petit déjeuner.
+19590 19591 2 Mozzarella de vache ou de bufflonne|Égouttez la boule avant de la peser. Pour une salade partagée, répartissez les graisses saturées selon la quantité de mozzarella que chacun reçoit.
+19590 12066 7 Feta ou mozzarella dans une salade de tomates|La feta s’émiette et la mozzarella se coupe en tranches. Pesez les deux garnitures pour savoir combien de sel elles apportent avant l’assaisonnement.
+19585 19590 6 Ricotta et mozzarella dans des lasagnes|La ricotta peut remplir toute une couche tandis que la mozzarella est répartie sur le dessus. Ajustez les quantités pour comparer les protéines réellement incorporées.
+12115 12118 10 Emmental en morceau ou déjà râpé|La comparaison porte sur le calcium du fromage. Un même volume de fromage râpé pèse différemment selon la finesse et le tassement.
+12120 12118 7 Parmesan et emmental sur des pâtes|Un fromage très aromatique peut être utilisé en moindre quantité. Comparez 10 g de parmesan à la masse d’emmental que vous râpez habituellement.
+12110 12115 6 Comté et emmental dans un sandwich|Une lamelle découpée dans une meule et une tranche préemballée ne pèsent pas nécessairement autant. La ligne des protéines permet de chiffrer la différence.
+12500 12066 7 Deux fromages de brebis et leur sel|Le roquefort et la feta s’emploient tous deux en petits morceaux. Pour une salade de noix, commencez par une garniture de 25 g.
+12001 12020 2 Camembert et brie sur un plateau|La taille d’une pointe dépend du diamètre du fromage. Pour comparer les graisses saturées, pesez les parts servies avec la croûte que vous consommez.
+12021 12022 7 Brie de Meaux et brie de Melun|Ces appellations distinguent deux fromages. La moyenne de sel ne décrit pas chaque meule. L’étiquette du morceau acheté reste le meilleur repère disponible.
+12006 12007 10 Le calcium de deux camemberts|Le tableau permet de comparer la composition moyenne selon le lait utilisé. Il ne permet pas de déduire la sécurité microbiologique d’un fromage.
+12500 12001 1 Roquefort ou camembert dans une sauce|La quantité de fromage que l’on fait fondre modifie les lipides de la sauce. Dans une recette à la crème, comptez aussi la matière grasse de cette dernière.
+12120 19585 10 Parmesan et ricotta dans une farce|Un fromage à pâte dure et un fromage frais n’ont pas la même humidité. Comparez leur calcium avec les proportions de la farce plutôt qu’à parts forcément égales.
+#Poissons et conserves|Les espèces et les préparations sont précisées sur chaque fiche. Le poisson égoutté et son liquide de couverture se comptent séparément.
+25996 25997 1 Saumon et cabillaud au menu|Les lipides totaux donnent une première différence entre les deux poissons cuits. Ils ne détaillent pas la quantité de chaque acide gras présent.
+26038 26025 6 Deux filets vapeur pour les protéines|La cuisson à la vapeur permet ici de comparer saumon et cabillaud avant toute sauce. Utilisez le poids du filet après retrait des parties non consommées.
+26023 26025 0 Cabillaud au four ou à la vapeur|Un filet peut perdre plus ou moins d’eau pendant la cuisson. La valeur énergétique par gramme dépend donc aussi du poids final de la chair.
+26019 26020 1 Maquereau rôti ou frit|Une préparation frite peut retenir de la matière grasse. Les valeurs du poisson cuit donnent un repère pour les lipides, à adapter si vous ajoutez une panure.
+26136 26019 24 Vitamine D et poissons du marché|Sardine et maquereau sont ici comparés après cuisson. Leur composition varie avec les prises, la saison et la part comestible du poisson.
+26041 26039 7 Thon rôti ou thon au naturel|L’expression « au naturel » décrit une conserve qui peut contenir du sel. La comparaison porte sur le thon égoutté et une portion de poisson rôti.
+26039 26180 1 Le thon à l’huile dans une salade|L’huile qui reste sur le poisson contribue aux lipides. Si vous récupérez une partie de l’huile pour la vinaigrette, pesez-la à part.
+26039 26242 6 Thon nature ou miettes à la tomate|La sauce occupe une partie du poids des miettes. Pour les protéines, comparez le contenu réellement utilisé dans la garniture du sandwich.
+26034 26035 2 Sardines à l’huile ou à la tomate|La masse de sauce et la nature de l’huile peuvent changer les graisses saturées. Lisez la présentation exacte de la boîte avant de calculer la portion.
+26034 26231 10 Les arêtes des sardines et le calcium|Certaines conserves contiennent des arêtes tendres, d’autres des filets sans arêtes. Les moyennes diffèrent aussi par la préparation et l’espèce utilisée.
+26040 26697 1 Sardines à l’huile d’olive ou de tournesol|Le nom de l’huile précise son origine. La quantité totale de lipides dépend en plus de la proportion d’huile retenue par les sardines.
+26037 26038 7 Saumon fumé et saumon vapeur|Une fine tranche de saumon fumé pèse souvent moins qu’un pavé vapeur. Comparez les deux masses réelles pour calculer le sel de chaque portion.
+26037 27029 6 Truite fumée ou saumon fumé sur des toasts|Divisez le poids du paquet par le nombre de toasts garnis. Vous pourrez alors comparer les protéines apportées par le poisson seul sur chaque pièce.
+26695 26696 1 Saumon fumé sauvage ou d’élevage|Les deux fiches concernent du poisson fumé. Le niveau de lipides est une moyenne qui ne suffit pas à caractériser tous les élevages ou toutes les espèces.
+26087 26019 7 Filet de maquereau fumé ou rôti|Pour une salade de pommes de terre, le poisson peut constituer une source importante d’assaisonnement. Vérifiez le sel avant d’ajouter des câpres ou des olives.
+26086 26096 4 Maquereau sauce tomate ou moutarde|Le sucre fait partie de certaines recettes salées. Comparez les deux sauces avec le poisson, en tenant compte de la quantité laissée dans la boîte.
+26119 26039 6 Saumon et thon en boîte pour une quiche|Les deux références concernent le poisson égoutté. Rapportez les protéines à la quantité versée dans la quiche puis au nombre de parts découpées.
+26230 27006 2 Truite et saumon au four|Pour deux portions rôties, la quantité de graisses saturées vient d’abord de la chair. Le beurre ajouté au service fait l’objet d’un calcul séparé.
+26120 25997 6 Merlu et cabillaud pour un plat de poisson blanc|La présentation en filets masque parfois les différences de poids. Ajustez les masses cuites pour comparer les protéines dans deux portions de poisson blanc.
+26229 26038 0 Pavé de saumon poêlé ou vapeur|La cuisson peut modifier le poids du pavé. Pour comparer l’énergie au service, utilisez la portion cuite et vérifiez si votre poêle contient une matière grasse ajoutée.
+#Viandes et charcuteries|Le poids comestible exclut les os. La découpe, le salage et la préparation peuvent varier entre les produits. Les chiffres mesurent uniquement leur composition.
+36004 36006 1 Une cuisse de poulet avec ou sans peau|Si vous écartez la peau après cuisson, pesez la viande seule. La différence de lipides entre les deux références dépend aussi de la proportion de peau sur chaque morceau.
+36030 36031 0 Poulet au bouillon, quelle partie peser ?|La peau peut rester dans la marmite ou être servie avec la viande. L’énergie du bouillon lui-même ne figure pas dans ces deux portions de poulet.
+36006 36018 6 Cuisse rôtie et filet grillé|Comparer le poids d’une cuisse entière à celui d’un filet reviendrait à inclure l’os. Utilisez la viande cuite détachée de la cuisse pour estimer les protéines.
+36018 36306 1 Escalope de dinde ou filet de poulet|Pour une poêlée, les deux découpes se prêtent aux émincés. Regardez la quantité de lipides de la viande avant de compter l’huile de cuisson.
+36306 36308 6 Dinde au four et dinde poêlée|La cuisson modifie la masse finale de l’escalope. Une différence de protéines à poids cuit égal ne signifie pas qu’un mode de cuisson en crée.
+36018 36041 0 Filet de poulet et mode de production|Le label bio décrit un mode de production. Les deux valeurs d’énergie représentent des échantillons distincts, sans établir de relation de cause à effet avec le label.
+36004 36033 2 Aile ou cuisse de poulet rôti|La proportion de peau diffère selon les morceaux. Pesez ce qui a été mangé en retranchant le poids des os restés dans l’assiette.
+28963 36018 7 Blanc de poulet en tranches et filet maison|Deux garnitures de sandwich peuvent porter le mot poulet. Comparez le sel de la tranche préparée à celui du filet grillé et tranché après cuisson.
+28964 36308 6 Dinde tranchée ou reste de rôti|Pour une salade froide, remplacez les tranches du paquet par des dés d’escalope cuite au four. Le tableau indique comment varie la part des protéines.
+28963 28964 7 Poulet et dinde au rayon charcuterie|Deux tranches de marques différentes n’ont pas toujours la même épaisseur. Ramenez leur sel au poids total utilisé dans votre sandwich.
+28906 28907 7 Jambon à teneur réduite en sel|Les deux références sont découennées et dégraissées. L’écart permet d’estimer la différence pour un croque-monsieur, même si les formulations commerciales varient.
+28901 28902 1 Le jambon avec ou sans couenne|Si vous retirez la couenne au moment de manger, la masse imprimée sur l’emballage ne correspond plus tout à fait à la portion. Reprenez le poids restant.
+28902 28906 2 Découenné signifie-t-il dégraissé ?|Ces deux mentions décrivent des opérations différentes. Comparez les graisses saturées des deux jambons supérieurs pour comprendre ce qui peut rester après découennage.
+28900 28812 7 Jambon cuit et jambon sec sur une planche|Le séchage change la concentration des constituants. Une tranche fine de jambon sec et une tranche épaisse de jambon cuit peuvent modifier la comparaison du sel par portion.
+28844 28845 6 Jambon de Parme ou Serrano|Les tranches sont souvent transparentes et se superposent dans l’assiette. Comptez leur poids cumulé pour obtenir la quantité de protéines de la dégustation.
+28811 28844 7 Bayonne et Parme dans une recette|Pour envelopper un légume ou un morceau de poisson, pesez seulement les bandes utilisées. Le sel du reste de la tranche ne participe pas à la recette.
+28504 28725 7 Lardons nature et fumés une fois cuits|La saveur fumée peut modifier la perception du salé. Comparez les lardons après cuisson, en séparant la graisse de cuisson si vous la laissez dans la poêle.
+28501 28504 1 Pourquoi peser les lardons avant et après ?|Pendant la cuisson, une partie de l’eau et du gras quitte les morceaux. Pour une quiche, indiquez si le jus de cuisson rejoint aussi la garniture.
+30300 30314 1 Saucisson sec allégé sur une planche|Pour estimer la différence de lipides, partez de quelques rondelles pesées. La réduction des matières grasses ne renseigne pas sur la teneur en sel.
+30315 30301 2 Chorizo ou saucisson sec pur porc|Une petite quantité de chorizo peut parfumer un plat entier. Comparez les graisses saturées de la part de chaque convive avec celles de quelques rondelles de saucisson.
+#Soupes et condiments|Les préparations déshydratées sont comparées après reconstitution lorsque la fiche le précise. Dosez les condiments à part et utilisez le poids du bol sans le récipient.
+11008 11073 4 Le ketchup allégé à l’échelle d’une cuillère|Comparez les sucres de deux portions de 15 g. Si vous ajoutez une seconde cuillère, modifiez seulement la masse correspondante pour visualiser le changement.
+11054 11079 1 Mayonnaise classique ou allégée|La consistance assez proche de deux sauces peut masquer un écart de lipides. Dans une salade composée, divisez la quantité totale de mayonnaise par le nombre de portions.
+11104 11216 7 Sauce soja sucrée et sauce soja classique|Le mot sucré décrit une saveur supplémentaire. La teneur en sel mérite sa propre lecture, surtout si la sauce sert à la fois de marinade et d’assaisonnement.
+11107 11178 7 Des olives dans la sauce tomate|Une sauce aux olives et une sauce aux oignons assaisonnent différemment des pâtes. Comparez la quantité de sel pour le poids de sauce versé sur une assiette.
+11207 11208 2 Sauce tomate aux légumes ou au fromage|Les deux pots ont une base de tomate. La quantité de graisses saturées aide à comprendre ce qui change avec le fromage et les autres ingrédients de la recette.
+11114 11177 6 Sauce à la viande ou aux champignons|Pour des lasagnes, la quantité de protéines dépend de la proportion de garniture dans la sauce. Pesez la sauce par part avant d’y ajouter la béchamel.
+20170 20268 3 Purée et double concentré de tomate|On utilise souvent le concentré en petite quantité et la purée comme base liquide. Pour comparer les glucides, essayez une cuillerée face à une louche.
+20260 11008 4 Coulis et ketchup pour tremper des légumes|Les deux sauces mettent en avant la tomate. La comparaison des sucres totaux ne suffit pas à reconnaître les sucres ajoutés, qui se repèrent dans les ingrédients.
+25914 25935 7 Soupe à la tomate en brique ou en sachet|Le sachet est ici compté après ajout d’eau. Si vous changez la dilution, la teneur par bol varie même en conservant la même quantité de poudre.
+25907 25925 3 Poireaux et pommes de terre dans deux potages|L’épaisseur du potage dépend de la proportion de pommes de terre et d’éventuels épaississants. Comparez les glucides des soupes prêtes à boire.
+25945 25954 1 Velouté de potiron et matières grasses|La crème peut figurer dans la brique ou être ajoutée à table. Ces moyennes servent à comparer les bases avant la dernière cuillerée de crème.
+25916 25956 5 Le minestrone et ses morceaux|Quand les morceaux restent au fond, deux bols de la même casserole peuvent différer. Mélangez la soupe avant de servir pour mieux répartir les légumes et leurs fibres.
+25910 25942 7 Soupe à l’oignon avant le gratin|Le pain et le fromage du gratin ajoutent leur propre sel. Le tableau concerne la soupe de départ, liquide ou reconstituée selon la référence.
+25903 25905 6 Les protéines d’une soupe de légumes variés|Le seul nom légumes variés ne donne pas les proportions de la recette. Comparez les protéines d’un bol entier et regardez si des légumineuses figurent dans les ingrédients.
+25912 25936 0 Soupe aux champignons, du sachet à la tasse|La poudre occupe peu de place avant dilution. Pour estimer l’énergie effectivement servie, pesez la soupe terminée et vérifiez si vous avez ajouté du lait.
+25913 25945 4 Carotte et potiron dans les soupes orangées|Une saveur douce peut venir naturellement des légumes. La comparaison des sucres de deux soupes ne permet pas, à elle seule, de savoir si le fabricant en a ajouté.
+25967 25914 1 Gaspacho froid et soupe de tomate chaude|Un gaspacho peut intégrer de l’huile à sa recette. L’écart de lipides entre ces produits concerne leurs formulations, pas la température de service.
+25900 25965 6 Potage de lentilles ou soupe de pois cassés|La proportion de légumes secs détermine en partie les protéines du bol. Ces chiffres concernent les soupes préparées et ne se confondent pas avec ceux des graines cuites seules.
+25947 25948 7 Bouillon de volaille et bouillon de légumes|Un cube est généralement réparti dans plusieurs portions. Pesez la quantité de bouillon reconstitué qui se retrouve effectivement dans chaque assiette.
+25972 25909 7 Du miso au pot-au-feu, le sel du bouillon|Si vous laissez du liquide dans le bol, la quantité bue peut être bien inférieure au volume servi. Ajustez le poids aux cuillerées consommées.
+#Chocolats et desserts glacés|Le poids d’un carré, d’une boule ou d’un bâtonnet varie. L’emballage indique souvent plusieurs portions. Pesez la part consommée avec ses éventuels enrobages.
+31005 31074 4 Chocolat noir à 50 % ou à 70 %|Le pourcentage de cacao ne donne pas directement la quantité de sucres. Pour comparer une dégustation de deux carrés, vérifiez aussi la taille des carrés de chaque tablette.
+31004 31010 10 Chocolat blanc et chocolat au lait|La couleur ne permet pas de déduire la quantité de calcium. La composition des deux tablettes dépend notamment des ingrédients laitiers incorporés à la recette.
+31004 31074 11 Du cacao et du fer dans la tablette|La quantité de fer rapportée à 100 g peut paraître importante. Faites le calcul sur un carré pour revenir à la quantité effectivement apportée par le chocolat.
+31004 31020 4 Chocolat au lait avec des édulcorants|Un chocolat sans sucres ajoutés peut toujours contenir les sucres de ses ingrédients laitiers. La liste des ingrédients permet aussi d’identifier les édulcorants.
+31030 31005 0 Sans sucres ajoutés, quelle énergie ?|Les matières grasses du chocolat contribuent à son énergie. Vérifiez la ligne des calories des deux tablettes, même si les mentions sur les sucres diffèrent.
+31085 31074 1 Tablette à pâtisser ou de dégustation|Dans une ganache, le chocolat représente une grande partie de la recette. Comparez les lipides du poids utilisé puis répartissez la préparation entre les portions.
+31009 31004 3 Les céréales croustillantes dans le chocolat|Les céréales ajoutent une texture et modifient la composition du carré. Les glucides comprennent notamment les sucres et l’amidon des ingrédients.
+31018 31004 6 Chocolat au lait et éclats de fruits secs|La proportion de noisettes ou d’amandes change entre tablettes. La teneur en protéines de la recette entière évite de compter le carré comme une portion de noix.
+31026 31010 2 Chocolat blanc avec ou sans fruits secs|Les inclusions remplacent une partie du chocolat à poids égal. Comparez les graisses saturées du mélange complet avant de choisir la quantité de copeaux pour un dessert.
+31069 31070 5 Fruits ou fruits secs dans le chocolat noir|Les inclusions peuvent être des morceaux, des préparations fruitées ou du praliné. Les fibres du produit fini dépendent de la nature et de la quantité de ces ajouts.
+31032 15202 4 Deux tartinades pour le goûter|Une pâte chocolat-noisette et une purée de cacahuète se tartinent différemment. Pesez le pot avant et après utilisation pour obtenir la masse de chaque couche.
+31000 31001 0 Une barre biscuitée ou enrobée ?|Une barre fine et une barre épaisse peuvent être vendues à l’unité sous des formats très différents. Calculez l’énergie de chaque barre avec son poids net.
+31002 31001 2 La noix de coco dans une barre chocolatée|La garniture et l’enrobage participent tous deux aux graisses saturées. Si le paquet contient deux demi-barres, adaptez la masse au nombre réellement consommé.
+39515 39524 1 Sorbet et crème glacée dans une coupe|Le volume d’une boule dépend de la cuillère et de l’air incorporé. Comparez les lipides avec le poids des boules plutôt qu’avec leur diamètre.
+39517 39515 4 La glace au yaourt et les sucres|La présence de yaourt ne renseigne pas sur la quantité de sucre de la recette glacée. Pour une coupe personnalisée, comptez séparément les nappages.
+39503 31013 0 Deux bâtonnets au congélateur|L’enrobage chocolaté fait partie de la masse comestible du premier bâtonnet. Retirez le poids du support si vous pesez la glace sur une balance.
+39509 39528 3 Deux cornets avec leur gaufrette|La gaufrette entre dans le total des glucides. Comparez des cornets entiers plutôt que de reprendre la composition d’une boule servie en coupe.
+39520 39515 2 Quand une glace est dite gourmande|Les morceaux de biscuits et les sauces peuvent modifier les graisses saturées. La moyenne de la catégorie ne remplace pas l’étiquette de votre parfum préféré.
+39524 39525 4 Sorbet en bac ou pot individuel|Une portion choisie à la cuillère peut dépasser le poids d’un petit pot. Ajustez la masse du bac pour voir à partir de quelle quantité les sucres se rapprochent.
+39526 31013 4 Glace à l’eau et sorbet en bâtonnet|Deux desserts très rafraîchissants peuvent différer par leur teneur en sucres. La quantité de fruits ne peut pas se déduire de cette seule ligne.
+#Boissons et jus|Les moyennes Ciqual sont données en grammes. Pour une mesure précise, posez le verre vide sur la balance, faites la tare puis versez la boisson.
+13034 2070 5 Une orange ou son jus pour les fibres ?|Quand la pulpe est écartée, le contenu du verre ne représente plus tout le fruit. Comparez le jus servi à la masse d’une orange sans écorce.
+13039 2074 4 Pomme entière et verre de pur jus|Un verre peut réunir le jus de plusieurs pommes. Les sucres totaux ne suffisent pas à comparer deux formes qui diffèrent aussi par les fibres et la mastication.
+2013 2012 9 Jus d’orange frais et jus à base de concentré|Le conditionnement, la durée de stockage et les fruits utilisés peuvent varier. L’écart mesuré pour la vitamine C ne permet pas d’isoler le rôle du procédé.
+2070 2377 4 Orange sanguine ou orange classique en jus|La couleur plus foncée du jus d’orange sanguine ne donne pas sa teneur en sucres. Comparez les deux verres sans ajout de sirop.
+2014 2074 0 Jus de pomme reconstitué et pur jus|Un jus à base de concentré est comparé ici une fois reconstitué. Les calories concernent la boisson prête à servir, et non le concentré initial.
+2070 2074 12 Pomme et orange dans le verre du matin|Le choix du parfum modifie la composition minérale du verre. Le tableau compare le potassium de deux purs jus pour un même poids.
+18900 18901 10 Boisson au soja enrichie ou nature ?|Les deux produits sont nature, mais un seul est présenté comme enrichi en calcium. Repérez la quantité déclarée sur la brique avant de remplacer une référence par l’autre.
+18900 18902 4 Une boisson au soja aromatisée|L’arôme et le sucre sont deux caractéristiques différentes. La version aromatisée de ce tableau est aussi sucrée, ce qui doit être vérifié sur chaque marque.
+18901 19041 6 Soja enrichi et lait demi-écrémé|Un enrichissement en calcium concerne un minéral précis. Regardez séparément les protéines si vous changez le liquide de votre porridge.
+18902 18903 10 Deux boissons au soja aromatisées et sucrées|Les saveurs proches ne permettent pas de reconnaître un enrichissement. Comparez le calcium et vérifiez la quantité que vous versez dans une tasse.
+#Alcool et portions|Le tableau mesure des grammes de boisson. Pour un verre mesuré en centilitres, utilisez le calculateur Alcool avec le degré indiqué sur la bouteille. Aucun niveau de consommation n’est sans risque.
+5001 5002 8 Bière courante et bière forte à masse égale|Deux bouteilles de même format peuvent contenir des quantités d’éthanol très différentes. Le calcul ci-dessous utilise la moyenne de chaque catégorie. Le degré réel prime pour une marque précise.
+5000 5009 8 Brune ou blanche, que dit la couleur ?|La couleur et le style de bière ne suffisent pas à déterminer la quantité d’alcool. Comparez les moyennes puis vérifiez le pourcentage volumique de chaque étiquette.
+5008 5010 8 Bière légère et bière spéciale|Une teneur plus faible peut être compensée par un verre plus grand. Modifiez la première masse pour observer comment évolue la quantité totale d’alcool pur.
+5004 5001 8 Le panaché contient-il encore de l’alcool ?|La limonade dilue la bière. Le résultat dépend de la proportion de chaque boisson. Le panaché de référence ne décrit pas nécessairement celui préparé à la maison.
+5006 5007 8 Cidre brut et cidre doux|Le goût sucré ne donne pas une mesure de l’alcool. Les deux fiches servent à distinguer la quantité d’éthanol et celle des sucres restant dans le cidre.
+5214 5215 8 Vin rouge et blanc sec dans le même verre|La couleur du vin n’identifie pas son degré. Deux vins d’une même catégorie peuvent aussi différer. Fiez-vous au volume versé et à l’étiquette pour chaque bouteille.
+5207 5201 8 Champagne et autre vin mousseux|Une flûte et une coupe ne contiennent pas forcément la même quantité. Vérifiez le remplissage réel pour éviter de confondre nombre de récipients et quantité d’alcool.
+1018 1019 8 Kir et kir royal, que change la base ?|Le vin tranquille et le champagne sont associés à une crème de fruits. Les proportions varient selon la préparation et la liqueur contribue elle aussi à l’alcool du verre.
+1004 1012 8 Du rhum à la boisson mélangée|Un cocktail peut être moins concentré et pourtant servi en plus grande quantité. Pour une recette connue, additionnez l’alcool de chaque ingrédient alcoolisé.
+1005 5001 8 Petit verre de whisky et grand verre de bière|Un petit contenant peut renfermer une quantité importante d’éthanol. Faites varier les deux masses pour comprendre pourquoi la seule taille du verre donne peu d’informations.

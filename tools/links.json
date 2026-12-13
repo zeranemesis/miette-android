@@ -1,0 +1,2325 @@
+{
+  "en:e280": {
+    "id": 3438,
+    "roles": [
+      "flavouring-agent",
+      "preservative"
+    ]
+  },
+  "en:e251": {
+    "id": 1569,
+    "roles": [
+      "colour-retention-agent",
+      "preservative"
+    ]
+  },
+  "en:e110": {
+    "id": 2703,
+    "roles": [
+      "colour"
+    ]
+  },
+  "en:e926": {
+    "id": 1422,
+    "roles": [
+      "flour-treatment-agent"
+    ]
+  },
+  "en:e624": {
+    "id": 468,
+    "roles": [
+      "flavour-enhancer",
+      "salt-substitute"
+    ]
+  },
+  "en:e515i": {
+    "id": 2482,
+    "roles": [
+      "flavour-enhancer",
+      "salt-substitute"
+    ]
+  },
+  "en:e161": {
+    "id": 2179,
+    "roles": [
+      "colour"
+    ]
+  },
+  "en:e905b": {
+    "id": 3110,
+    "roles": [
+      "antifoaming-agent",
+      "glazing-agent",
+      "lubricant",
+      "release-agent"
+    ]
+  },
+  "en:e574": {
+    "id": 2851,
+    "roles": [
+      "acid",
+      "acidity-regulator",
+      "raising-agent",
+      "sequestrant"
+    ]
+  },
+  "en:e964": {
+    "id": 3167,
+    "roles": [
+      "texturizer",
+      "thickener",
+      "bulking-agent",
+      "humectant",
+      "stabiliser",
+      "sweetener"
+    ]
+  },
+  "en:e475": {
+    "id": 3561,
+    "roles": [
+      "emulsifier"
+    ]
+  },
+  "en:e450vii": {
+    "id": 3791,
+    "roles": [
+      "emulsifier",
+      "raising-agent",
+      "nutrient-supplement",
+      "raising-agent",
+      "stabiliser"
+    ]
+  },
+  "en:e524": {
+    "id": 3939,
+    "roles": [
+      "acidity-regulator"
+    ]
+  },
+  "en:e463": {
+    "id": 609,
+    "roles": [
+      "thickener",
+      "emulsifier",
+      "glazing-agent",
+      "stabiliser"
+    ]
+  },
+  "en:e580": {
+    "id": 2769,
+    "roles": [
+      "yeast-food",
+      "acidity-regulator",
+      "firming-agent",
+      "nutrient-supplement"
+    ]
+  },
+  "en:e1520": {
+    "id": 2698,
+    "roles": [
+      "carrier",
+      "glazing-agent",
+      "humectant"
+    ]
+  },
+  "en:e334": {
+    "id": 4746,
+    "roles": [
+      "flavouring-agent",
+      "acid",
+      "antioxidant-synergist",
+      "sequestrant",
+      "synergist"
+    ]
+  },
+  "en:e504i": {
+    "id": 4697,
+    "roles": [
+      "anticaking-agent",
+      "bleaching-agent",
+      "colour-retention-agent"
+    ]
+  },
+  "en:e1413": {
+    "id": 1068,
+    "roles": [
+      "thickener",
+      "stabiliser"
+    ]
+  },
+  "en:e515": {
+    "id": 2482,
+    "roles": [
+      "flavour-enhancer",
+      "salt-substitute"
+    ],
+    "example": "POTASSIUM SULFATE"
+  },
+  "xx:e126": {
+    "id": 3822,
+    "roles": [
+      "colour"
+    ]
+  },
+  "en:e161i": {
+    "id": 1418,
+    "roles": [
+      "colour"
+    ]
+  },
+  "en:e224": {
+    "id": 2272,
+    "roles": [
+      "antioxidant",
+      "preservative"
+    ]
+  },
+  "en:e526": {
+    "id": 82,
+    "roles": [
+      "acidity-regulator",
+      "firming-agent"
+    ]
+  },
+  "en:e905g": {
+    "id": 3997,
+    "roles": [
+      "glazing-agent",
+      "release-agent"
+    ]
+  },
+  "en:e403": {
+    "id": 879,
+    "roles": [
+      "thickener",
+      "emulsifier",
+      "gelling-agent",
+      "stabiliser"
+    ]
+  },
+  "en:e213": {
+    "id": 452,
+    "roles": [
+      "preservative"
+    ]
+  },
+  "en:e904": {
+    "id": 1749,
+    "roles": [
+      "glazing-agent"
+    ],
+    "example": "SHELLAC, BLEACHED"
+  },
+  "en:e473": {
+    "id": 2736,
+    "roles": [
+      "emulsifier"
+    ]
+  },
+  "en:e440": {
+    "id": 3043,
+    "roles": [
+      "thickener",
+      "emulsifier",
+      "gelling-agent",
+      "stabiliser"
+    ]
+  },
+  "en:e966": {
+    "id": 3084,
+    "roles": [
+      "texturizer",
+      "thickener",
+      "sweetener"
+    ]
+  },
+  "en:e576": {
+    "id": 2763,
+    "roles": [
+      "yeast-food",
+      "sequestrant"
+    ]
+  },
+  "en:e302": {
+    "id": 1348,
+    "roles": [
+      "antioxidant"
+    ]
+  },
+  "en:e626": {
+    "id": 862,
+    "roles": [
+      "flavour-enhancer"
+    ]
+  },
+  "en:e905a": {
+    "id": 2803,
+    "roles": [
+      "glazing-agent",
+      "lubricant",
+      "release-agent"
+    ]
+  },
+  "en:e481": {
+    "id": 3446,
+    "roles": [
+      "emulsifier",
+      "stabiliser"
+    ]
+  },
+  "en:e171": {
+    "id": 2723,
+    "roles": [
+      "colour"
+    ]
+  },
+  "en:e359": {
+    "id": 928,
+    "roles": [
+      "acidity-regulator"
+    ]
+  },
+  "en:e101i": {
+    "id": 4091,
+    "roles": [
+      "colour"
+    ]
+  },
+  "en:e226": {
+    "id": 1361,
+    "roles": []
+  },
+  "en:e951": {
+    "id": 62,
+    "roles": [
+      "sweetener"
+    ]
+  },
+  "en:e513": {
+    "id": 2101,
+    "roles": [
+      "acid"
+    ]
+  },
+  "en:e336": {
+    "id": 1695,
+    "roles": [
+      "sequestrant",
+      "stabiliser"
+    ],
+    "example": "POTASSIUM L(+)-TARTRATE"
+  },
+  "en:e941": {
+    "id": 1040,
+    "roles": [
+      "freezing-agent",
+      "propellent-gas"
+    ]
+  },
+  "en:e632": {
+    "id": 1803,
+    "roles": [
+      "flavour-enhancer"
+    ]
+  },
+  "en:e416": {
+    "id": 1,
+    "roles": [
+      "thickener",
+      "emulsifier",
+      "stabiliser"
+    ]
+  },
+  "en:e154": {
+    "id": 1274,
+    "roles": [
+      "colour"
+    ]
+  },
+  "en:e264": {
+    "id": 438,
+    "roles": [
+      "acidity-regulator"
+    ]
+  },
+  "en:e322i": {
+    "id": 1477,
+    "roles": [
+      "antioxidant",
+      "emulsifier"
+    ]
+  },
+  "en:e500iii": {
+    "id": 4004,
+    "roles": [
+      "acidity-regulator"
+    ]
+  },
+  "en:e1209": {
+    "id": 6192,
+    "roles": [
+      "glazing-agent"
+    ]
+  },
+  "en:e315": {
+    "id": 2602,
+    "roles": [
+      "antioxidant"
+    ]
+  },
+  "en:e142": {
+    "id": 611,
+    "roles": [
+      "colour"
+    ]
+  },
+  "en:e304i": {
+    "id": 60,
+    "roles": [
+      "antioxidant"
+    ]
+  },
+  "en:e634": {
+    "id": 2165,
+    "roles": [
+      "flavour-enhancer"
+    ]
+  },
+  "en:e152": {
+    "id": 1105,
+    "roles": [
+      "colour"
+    ]
+  },
+  "en:e351": {
+    "id": 1877,
+    "roles": [
+      "acidity-regulator",
+      "flavour-enhancer"
+    ],
+    "example": "POTASSIUM DL-MALATE solution"
+  },
+  "en:e380": {
+    "id": 504,
+    "roles": [
+      "acidity-regulator"
+    ]
+  },
+  "en:e262i": {
+    "id": 2970,
+    "roles": [
+      "acidity-regulator"
+    ]
+  },
+  "en:e902": {
+    "id": 1401,
+    "roles": [
+      "texturizer",
+      "thickener",
+      "carrier",
+      "carrier",
+      "chewing-gum-base-compound",
+      "clouding-agent",
+      "glazing-agent"
+    ]
+  },
+  "en:e160c": {
+    "id": 5866,
+    "roles": [
+      "colour"
+    ]
+  },
+  "en:e500ii": {
+    "id": 1892,
+    "roles": [
+      "acidity-regulator",
+      "raising-agent",
+      "raising-agent"
+    ]
+  },
+  "en:e452v": {
+    "id": 2670,
+    "roles": [
+      "emulsifier",
+      "sequestrant"
+    ]
+  },
+  "en:e366": {
+    "id": 3530,
+    "roles": [
+      "acidity-regulator"
+    ]
+  },
+  "en:e922": {
+    "id": 3683,
+    "roles": [
+      "flour-treatment-agent"
+    ]
+  },
+  "en:e452iii": {
+    "id": 984,
+    "roles": [
+      "emulsifier",
+      "raising-agent",
+      "nutrient-supplement",
+      "raising-agent",
+      "stabiliser"
+    ]
+  },
+  "en:e636": {
+    "id": 2915,
+    "roles": [
+      "flavouring-agent",
+      "flavour-enhancer",
+      "stabiliser"
+    ]
+  },
+  "en:e412": {
+    "id": 863,
+    "roles": [
+      "thickener",
+      "emulsifier",
+      "stabiliser"
+    ]
+  },
+  "en:e388": {
+    "id": 262,
+    "roles": [
+      "antioxidant"
+    ]
+  },
+  "en:e202": {
+    "id": 2724,
+    "roles": [
+      "preservative"
+    ]
+  },
+  "en:e1504": {
+    "id": 3075,
+    "roles": [
+      "flavouring-agent",
+      "carrier"
+    ]
+  },
+  "en:e222": {
+    "id": 2269,
+    "roles": [
+      "antioxidant",
+      "preservative"
+    ]
+  },
+  "en:e536": {
+    "id": 3529,
+    "roles": [
+      "anticaking-agent"
+    ]
+  },
+  "en:e249": {
+    "id": 2842,
+    "roles": [
+      "colour-retention-agent",
+      "preservative"
+    ]
+  },
+  "en:e1440": {
+    "id": 3694,
+    "roles": [
+      "thickener",
+      "emulsifier",
+      "stabiliser"
+    ]
+  },
+  "en:e131": {
+    "id": 2513,
+    "roles": [
+      "colour"
+    ]
+  },
+  "en:e622": {
+    "id": 4073,
+    "roles": [
+      "flavour-enhancer",
+      "salt-substitute"
+    ]
+  },
+  "en:e306": {
+    "id": 3027,
+    "roles": [
+      "antioxidant"
+    ],
+    "example": "Mixed TOCOPHEROLS concentrate"
+  },
+  "en:e572": {
+    "id": 4275,
+    "roles": [
+      "anticaking-agent",
+      "emulsifier"
+    ]
+  },
+  "en:e559": {
+    "id": 843,
+    "roles": [
+      "anticaking-agent"
+    ]
+  },
+  "en:e522": {
+    "id": 2374,
+    "roles": [
+      "acidity-regulator",
+      "firming-agent",
+      "raising-agent"
+    ]
+  },
+  "en:e236": {
+    "id": 1561,
+    "roles": [
+      "flavouring-agent",
+      "preservative"
+    ]
+  },
+  "en:e472g": {
+    "id": 2339,
+    "roles": [
+      "emulsifier",
+      "flour-treatment-agent"
+    ]
+  },
+  "en:e528": {
+    "id": 2881,
+    "roles": [
+      "acidity-regulator",
+      "colour-retention-agent"
+    ]
+  },
+  "en:e555": {
+    "id": 3124,
+    "roles": [
+      "anticaking-agent"
+    ]
+  },
+  "en:e1521": {
+    "id": 212,
+    "roles": [
+      "adjuvant",
+      "carrier"
+    ],
+    "example": "POLYETHYLENE GLYCOLS"
+  },
+  "en:e968": {
+    "id": 961,
+    "roles": [
+      "carrier",
+      "carrier",
+      "flavour-enhancer",
+      "humectant",
+      "sweetener"
+    ]
+  },
+  "en:e444": {
+    "id": 508,
+    "roles": [
+      "adjuvant",
+      "clouding-agent",
+      "emulsifying-salt"
+    ]
+  },
+  "en:e628": {
+    "id": 1801,
+    "roles": [
+      "flavour-enhancer"
+    ]
+  },
+  "en:e578": {
+    "id": 2190,
+    "roles": [
+      "acidity-regulator",
+      "firming-agent",
+      "nutrient-supplement",
+      "sequestrant"
+    ]
+  },
+  "en:e953": {
+    "id": 1289,
+    "roles": [
+      "anticaking-agent",
+      "bulking-agent",
+      "glazing-agent",
+      "sweetener"
+    ]
+  },
+  "en:e367": {
+    "id": 2189,
+    "roles": [
+      "acidity-regulator"
+    ]
+  },
+  "en:e140i": {
+    "id": 369,
+    "roles": [
+      "colour"
+    ]
+  },
+  "en:e508": {
+    "id": 1874,
+    "roles": [
+      "yeast-food",
+      "flavour-enhancer",
+      "gelling-agent"
+    ]
+  },
+  "en:e511": {
+    "id": 3331,
+    "roles": [
+      "colour-retention-agent",
+      "firming-agent"
+    ]
+  },
+  "en:e228": {
+    "id": 2445,
+    "roles": [
+      "antioxidant",
+      "preservative"
+    ]
+  },
+  "en:e483": {
+    "id": 5181,
+    "roles": [
+      "flour-treatment-agent"
+    ]
+  },
+  "en:e332ii": {
+    "id": 366,
+    "roles": [
+      "acidity-regulator",
+      "sequestrant",
+      "stabiliser"
+    ]
+  },
+  "en:e421": {
+    "id": 5119,
+    "roles": [
+      "texturizer",
+      "thickener",
+      "bulking-agent",
+      "humectant",
+      "stabiliser",
+      "sweetener"
+    ]
+  },
+  "en:e173": {
+    "id": 1756,
+    "roles": [
+      "colour"
+    ],
+    "example": "ALUMINIUM POWDER"
+  },
+  "en:e338": {
+    "id": 2530,
+    "roles": [
+      "acid",
+      "antioxidant-synergist",
+      "sequestrant",
+      "synergist"
+    ]
+  },
+  "en:e150": {
+    "id": 423,
+    "roles": [
+      "colour"
+    ],
+    "example": "CARAMEL COLOUR, Class I"
+  },
+  "en:e401": {
+    "id": 1823,
+    "roles": [
+      "thickener",
+      "emulsifier",
+      "gelling-agent",
+      "stabiliser"
+    ]
+  },
+  "en:e418": {
+    "id": 2056,
+    "roles": [
+      "thickener",
+      "gelling-agent",
+      "stabiliser"
+    ]
+  },
+  "en:e260": {
+    "id": 4785,
+    "roles": [
+      "flavouring-agent",
+      "acid",
+      "acidity-regulator",
+      "preservative"
+    ]
+  },
+  "en:e586": {
+    "id": 657,
+    "roles": [
+      "antioxidant",
+      "colour-retention-agent"
+    ]
+  },
+  "en:e211": {
+    "id": 1098,
+    "roles": [
+      "preservative"
+    ]
+  },
+  "en:e123": {
+    "id": 996,
+    "roles": [
+      "colour"
+    ]
+  },
+  "en:e905ci": {
+    "id": 282,
+    "roles": [
+      "antifoaming-agent",
+      "bulking-agent",
+      "chewing-gum-base-compound",
+      "glazing-agent"
+    ]
+  },
+  "en:e284": {
+    "id": 1110,
+    "roles": [
+      "preservative"
+    ]
+  },
+  "en:e307": {
+    "id": 3025,
+    "roles": [
+      "antioxidant"
+    ],
+    "example": "DL-alpha-TOCOPHEROL"
+  },
+  "en:e304ii": {
+    "id": 61,
+    "roles": [
+      "antioxidant"
+    ]
+  },
+  "en:e160d": {
+    "id": 2876,
+    "roles": [
+      "colour"
+    ]
+  },
+  "en:e620": {
+    "id": 668,
+    "roles": [
+      "flavour-enhancer",
+      "salt-substitute"
+    ]
+  },
+  "en:e955": {
+    "id": 2340,
+    "roles": [
+      "sweetener"
+    ]
+  },
+  "en:e960": {
+    "id": 267,
+    "roles": [
+      "sweetener"
+    ]
+  },
+  "en:e1203": {
+    "id": 4829,
+    "roles": [
+      "thickener",
+      "glazing-agent"
+    ]
+  },
+  "en:e494": {
+    "id": 3008,
+    "roles": [
+      "emulsifier",
+      "stabiliser"
+    ]
+  },
+  "en:e520": {
+    "id": 730,
+    "roles": [
+      "firming-agent"
+    ],
+    "example": "ALUMINIUM SULFATE (anhydrous)"
+  },
+  "en:e327": {
+    "id": 88,
+    "roles": [
+      "yeast-food",
+      "acidity-regulator",
+      "flour-treatment-agent"
+    ]
+  },
+  "en:e200": {
+    "id": 2443,
+    "roles": [
+      "preservative"
+    ]
+  },
+  "en:e637": {
+    "id": 4705,
+    "roles": [
+      "flavouring-agent",
+      "flavour-enhancer",
+      "stabiliser"
+    ]
+  },
+  "en:e270": {
+    "id": 3367,
+    "roles": [
+      "flavouring-agent",
+      "acid",
+      "acidity-regulator"
+    ]
+  },
+  "en:e125": {
+    "id": 4852,
+    "roles": [
+      "colour"
+    ]
+  },
+  "en:e243": {
+    "id": 5865,
+    "roles": [
+      "preservative"
+    ]
+  },
+  "en:e262ii": {
+    "id": 1654,
+    "roles": [
+      "preservative",
+      "sequestrant"
+    ]
+  },
+  "en:e461": {
+    "id": 700,
+    "roles": [
+      "thickener",
+      "emulsifier",
+      "stabiliser"
+    ]
+  },
+  "en:e905d": {
+    "id": 4641,
+    "roles": [
+      "glazing-agent",
+      "lubricant",
+      "release-agent"
+    ]
+  },
+  "en:e330": {
+    "id": 3594,
+    "roles": [
+      "flavouring-agent",
+      "acid",
+      "antioxidant-synergist",
+      "sequestrant",
+      "synergist"
+    ]
+  },
+  "en:e452iv": {
+    "id": 2162,
+    "roles": [
+      "texturizer",
+      "thickener",
+      "emulsifier",
+      "humectant",
+      "sequestrant"
+    ]
+  },
+  "en:e105": {
+    "id": 1570,
+    "roles": [
+      "colour"
+    ]
+  },
+  "en:e500i": {
+    "id": 3252,
+    "roles": [
+      "acidity-regulator"
+    ]
+  },
+  "en:e163": {
+    "id": 1491,
+    "roles": [
+      "colour"
+    ]
+  },
+  "en:e220": {
+    "id": 985,
+    "roles": [
+      "antioxidant",
+      "flour-treatment-agent",
+      "preservative"
+    ]
+  },
+  "en:e930": {
+    "id": 111,
+    "roles": [
+      "flour-treatment-agent"
+    ]
+  },
+  "en:e905cii": {
+    "id": 3021,
+    "roles": [
+      "antifoaming-agent",
+      "bulking-agent",
+      "chewing-gum-base-compound",
+      "glazing-agent"
+    ]
+  },
+  "en:e538": {
+    "id": 2828,
+    "roles": [
+      "anticaking-agent"
+    ]
+  },
+  "en:e1205": {
+    "id": 6474,
+    "roles": [
+      "release-agent"
+    ]
+  },
+  "en:e345": {
+    "id": 4272,
+    "roles": []
+  },
+  "en:e311": {
+    "id": 4118,
+    "roles": [
+      "antioxidant"
+    ]
+  },
+  "en:e282": {
+    "id": 2163,
+    "roles": [
+      "preservative"
+    ]
+  },
+  "en:e450ii": {
+    "id": 3616,
+    "roles": [
+      "emulsifier",
+      "raising-agent",
+      "nutrient-supplement",
+      "raising-agent",
+      "stabiliser"
+    ]
+  },
+  "en:e133": {
+    "id": 3309,
+    "roles": [
+      "colour"
+    ]
+  },
+  "en:e492": {
+    "id": 3983,
+    "roles": [
+      "emulsifier"
+    ]
+  },
+  "en:e907": {
+    "id": 722,
+    "roles": [
+      "glazing-agent",
+      "release-agent"
+    ]
+  },
+  "en:e1412": {
+    "id": 3281,
+    "roles": [
+      "thickener",
+      "stabiliser"
+    ]
+  },
+  "en:e328": {
+    "id": 136,
+    "roles": [
+      "acidity-regulator",
+      "flour-treatment-agent"
+    ]
+  },
+  "en:e431": {
+    "id": 2416,
+    "roles": [
+      "emulsifier"
+    ]
+  },
+  "en:e355": {
+    "id": 194,
+    "roles": [
+      "flavouring-agent",
+      "acidity-regulator"
+    ]
+  },
+  "en:e341iii": {
+    "id": 607,
+    "roles": [
+      "acidity-regulator",
+      "anticaking-agent"
+    ]
+  },
+  "en:e227": {
+    "id": 81,
+    "roles": [
+      "firming-agent",
+      "preservative"
+    ]
+  },
+  "en:e343i": {
+    "id": 1530,
+    "roles": [
+      "acidity-regulator",
+      "nutrient-supplement"
+    ]
+  },
+  "en:e530": {
+    "id": 2376,
+    "roles": [
+      "anticaking-agent"
+    ]
+  },
+  "en:e417": {
+    "id": 4115,
+    "roles": [
+      "thickener",
+      "stabiliser"
+    ]
+  },
+  "en:e630": {
+    "id": 566,
+    "roles": [
+      "flavour-enhancer"
+    ]
+  },
+  "en:e519": {
+    "id": 1353,
+    "roles": [
+      "colour-retention-agent",
+      "preservative"
+    ]
+  },
+  "en:e938": {
+    "id": 1861,
+    "roles": [
+      "propellent-gas"
+    ]
+  },
+  "en:e353": {
+    "id": 6462,
+    "roles": [
+      "acidity-regulator"
+    ]
+  },
+  "en:e967": {
+    "id": 2620,
+    "roles": [
+      "humectant",
+      "sweetener"
+    ]
+  },
+  "en:e407a": {
+    "id": 4387,
+    "roles": [
+      "thickener",
+      "emulsifier",
+      "gelling-agent",
+      "stabiliser"
+    ]
+  },
+  "en:e577": {
+    "id": 4660,
+    "roles": [
+      "yeast-food",
+      "acidity-regulator",
+      "nutrient-supplement"
+    ]
+  },
+  "en:e627": {
+    "id": 822,
+    "roles": [
+      "flavour-enhancer"
+    ]
+  },
+  "en:e507": {
+    "id": 2799,
+    "roles": [
+      "acid"
+    ]
+  },
+  "en:e1207": {
+    "id": 6473,
+    "roles": [
+      "release-agent"
+    ]
+  },
+  "en:e504ii": {
+    "id": 2882,
+    "roles": [
+      "acidity-regulator",
+      "anticaking-agent",
+      "carrier",
+      "carrier",
+      "colour-retention-agent"
+    ]
+  },
+  "en:e300": {
+    "id": 59,
+    "roles": [
+      "antioxidant"
+    ]
+  },
+  "en:e1519": {
+    "id": 4724,
+    "roles": [
+      "flavouring-agent",
+      "carrier"
+    ]
+  },
+  "en:e1503": {
+    "id": 96,
+    "roles": [
+      "carrier",
+      "release-agent"
+    ]
+  },
+  "en:e464": {
+    "id": 2510,
+    "roles": [
+      "thickener",
+      "emulsifier",
+      "stabiliser"
+    ]
+  },
+  "en:e924a": {
+    "id": 4265,
+    "roles": []
+  },
+  "en:e406": {
+    "id": 1163,
+    "roles": [
+      "thickener",
+      "emulsifier",
+      "stabiliser"
+    ]
+  },
+  "en:e948": {
+    "id": 2739,
+    "roles": [
+      "propellent-gas"
+    ]
+  },
+  "en:e523": {
+    "id": 299,
+    "roles": [
+      "acidity-regulator",
+      "colour-retention-agent"
+    ]
+  },
+  "en:e357": {
+    "id": 3636,
+    "roles": [
+      "acidity-regulator"
+    ]
+  },
+  "en:e623": {
+    "id": 3790,
+    "roles": [
+      "flavour-enhancer",
+      "salt-substitute"
+    ]
+  },
+  "en:e1403": {
+    "id": 273,
+    "roles": [
+      "thickener",
+      "emulsifier",
+      "stabiliser"
+    ]
+  },
+  "en:e503": {
+    "id": 1215,
+    "roles": [
+      "acidity-regulator",
+      "raising-agent"
+    ],
+    "example": "AMMONIUM CARBONATE"
+  },
+  "en:e925": {
+    "id": 552,
+    "roles": [
+      "bleaching-agent",
+      "flour-treatment-agent"
+    ]
+  },
+  "en:e312": {
+    "id": 1885,
+    "roles": [
+      "antioxidant"
+    ]
+  },
+  "en:e1206": {
+    "id": 6472,
+    "roles": [
+      "release-agent"
+    ]
+  },
+  "en:e223": {
+    "id": 1824,
+    "roles": [
+      "antioxidant",
+      "flour-treatment-agent",
+      "preservative"
+    ]
+  },
+  "en:e111": {
+    "id": 2260,
+    "roles": [
+      "colour"
+    ]
+  },
+  "en:e503i": {
+    "id": 1215,
+    "roles": [
+      "acidity-regulator",
+      "raising-agent"
+    ]
+  },
+  "en:e281": {
+    "id": 3999,
+    "roles": [
+      "preservative"
+    ]
+  },
+  "en:e516": {
+    "id": 1360,
+    "roles": [
+      "yeast-food",
+      "firming-agent",
+      "flour-treatment-agent",
+      "sequestrant"
+    ]
+  },
+  "en:e250": {
+    "id": 4792,
+    "roles": [
+      "colour-retention-agent",
+      "preservative"
+    ]
+  },
+  "en:e1422": {
+    "id": 78,
+    "roles": [
+      "thickener",
+      "emulsifier",
+      "stabiliser"
+    ]
+  },
+  "en:e491": {
+    "id": 2271,
+    "roles": [
+      "emulsifier"
+    ]
+  },
+  "en:e128": {
+    "id": 228,
+    "roles": [
+      "colour"
+    ]
+  },
+  "en:e155": {
+    "id": 3815,
+    "roles": [
+      "colour"
+    ]
+  },
+  "en:e203": {
+    "id": 2088,
+    "roles": [
+      "preservative"
+    ]
+  },
+  "en:e625": {
+    "id": 2708,
+    "roles": [
+      "flavour-enhancer",
+      "salt-substitute"
+    ]
+  },
+  "en:e514i": {
+    "id": 3447,
+    "roles": [
+      "colour-retention-agent"
+    ]
+  },
+  "en:e170i": {
+    "id": 457,
+    "roles": [
+      "anticaking-agent"
+    ]
+  },
+  "en:e575": {
+    "id": 1370,
+    "roles": [
+      "acid",
+      "acidity-regulator",
+      "raising-agent",
+      "sequestrant"
+    ]
+  },
+  "en:e424": {
+    "id": 1085,
+    "roles": [
+      "thickener",
+      "firming-agent",
+      "gelling-agent",
+      "stabiliser"
+    ]
+  },
+  "en:e451i": {
+    "id": 2181,
+    "roles": [
+      "texturizer",
+      "thickener",
+      "sequestrant"
+    ]
+  },
+  "en:e923": {
+    "id": 2150,
+    "roles": [
+      "flour-treatment-agent"
+    ]
+  },
+  "en:e161g": {
+    "id": 1268,
+    "roles": [
+      "colour"
+    ]
+  },
+  "en:e558": {
+    "id": 699,
+    "roles": [
+      "anticaking-agent"
+    ]
+  },
+  "en:e474": {
+    "id": 2341,
+    "roles": [
+      "emulsifier"
+    ]
+  },
+  "en:e525": {
+    "id": 2446,
+    "roles": [
+      "acidity-regulator"
+    ]
+  },
+  "en:e214": {
+    "id": 2695,
+    "roles": [
+      "preservative"
+    ]
+  },
+  "en:e903": {
+    "id": 939,
+    "roles": [
+      "acidity-regulator",
+      "bulking-agent",
+      "carrier",
+      "carrier",
+      "glazing-agent"
+    ]
+  },
+  "en:e965": {
+    "id": 4276,
+    "roles": [
+      "bulking-agent",
+      "humectant",
+      "stabiliser",
+      "sweetener"
+    ]
+  },
+  "en:e404": {
+    "id": 2806,
+    "roles": [
+      "thickener",
+      "emulsifier",
+      "gelling-agent",
+      "stabiliser"
+    ]
+  },
+  "en:e466": {
+    "id": 3773,
+    "roles": [
+      "thickener",
+      "emulsifier",
+      "stabiliser"
+    ]
+  },
+  "en:e940": {
+    "id": 647,
+    "roles": [
+      "freezing-agent",
+      "propellent-gas"
+    ]
+  },
+  "en:e916": {
+    "id": 887,
+    "roles": [
+      "flour-treatment-agent"
+    ]
+  },
+  "en:e290": {
+    "id": 592,
+    "roles": [
+      "extraction-solvent",
+      "freezing-agent",
+      "preservative",
+      "propellent-gas"
+    ]
+  },
+  "en:e415": {
+    "id": 802,
+    "roles": [
+      "thickener",
+      "emulsifier",
+      "foaming-agent",
+      "stabiliser"
+    ]
+  },
+  "en:e263": {
+    "id": 2804,
+    "roles": [
+      "acidity-regulator",
+      "preservative",
+      "stabiliser"
+    ]
+  },
+  "en:e331iii": {
+    "id": 349,
+    "roles": [
+      "acidity-regulator",
+      "sequestrant",
+      "stabiliser"
+    ]
+  },
+  "en:e153": {
+    "id": 2323,
+    "roles": [
+      "colour"
+    ]
+  },
+  "en:e514": {
+    "id": 3447,
+    "roles": [
+      "colour-retention-agent"
+    ],
+    "example": "SODIUM SULFATE"
+  },
+  "en:e170": {
+    "id": 457,
+    "roles": [
+      "anticaking-agent"
+    ],
+    "example": "CALCIUM CARBONATE"
+  },
+  "en:e143": {
+    "id": 1356,
+    "roles": [
+      "colour"
+    ]
+  },
+  "en:e100": {
+    "id": 1355,
+    "roles": [
+      "colour"
+    ]
+  },
+  "en:e633": {
+    "id": 83,
+    "roles": [
+      "flavour-enhancer"
+    ]
+  },
+  "en:e1450": {
+    "id": 340,
+    "roles": [
+      "thickener",
+      "emulsifier",
+      "stabiliser"
+    ]
+  },
+  "en:e501ii": {
+    "id": 2286,
+    "roles": [
+      "acidity-regulator",
+      "raising-agent",
+      "raising-agent"
+    ]
+  },
+  "en:e1411": {
+    "id": 2822,
+    "roles": [
+      "thickener",
+      "emulsifier"
+    ]
+  },
+  "en:e316": {
+    "id": 2641,
+    "roles": [
+      "antioxidant"
+    ]
+  },
+  "en:e512": {
+    "id": 4291,
+    "roles": [
+      "antioxidant",
+      "colour-retention-agent"
+    ]
+  },
+  "en:e303": {
+    "id": 3233,
+    "roles": [
+      "antioxidant"
+    ]
+  },
+  "en:e339iii": {
+    "id": 2989,
+    "roles": [
+      "acidity-regulator",
+      "sequestrant",
+      "stabiliser"
+    ]
+  },
+  "en:e365": {
+    "id": 2762,
+    "roles": [
+      "acidity-regulator",
+      "flavour-enhancer"
+    ]
+  },
+  "en:e422": {
+    "id": 1565,
+    "roles": [
+      "thickener",
+      "flavouring-agent",
+      "carrier",
+      "emulsifier",
+      "humectant"
+    ]
+  },
+  "en:e402": {
+    "id": 3122,
+    "roles": [
+      "thickener",
+      "emulsifier",
+      "gelling-agent",
+      "stabiliser"
+    ]
+  },
+  "en:e381": {
+    "id": 1775,
+    "roles": [
+      "anticaking-agent",
+      "nutrient-supplement"
+    ]
+  },
+  "en:e460ii": {
+    "id": 251,
+    "roles": [
+      "texturizer",
+      "thickener",
+      "anticaking-agent",
+      "emulsifier"
+    ]
+  },
+  "en:e212": {
+    "id": 2283,
+    "roles": [
+      "preservative"
+    ]
+  },
+  "en:e323": {
+    "id": 2707,
+    "roles": [
+      "antioxidant"
+    ]
+  },
+  "en:e535": {
+    "id": 2761,
+    "roles": [
+      "anticaking-agent"
+    ]
+  },
+  "en:e107": {
+    "id": 3225,
+    "roles": [
+      "colour"
+    ]
+  },
+  "en:e1505": {
+    "id": 3286,
+    "roles": [
+      "flavouring-agent",
+      "carrier",
+      "sequestrant"
+    ]
+  },
+  "en:e1000": {
+    "id": 1950,
+    "roles": [
+      "emulsifier"
+    ]
+  },
+  "en:e635": {
+    "id": 4140,
+    "roles": [
+      "flavour-enhancer"
+    ]
+  },
+  "en:e905f": {
+    "id": 3896,
+    "roles": [
+      "glazing-agent",
+      "release-agent"
+    ]
+  },
+  "en:e1442": {
+    "id": 2343,
+    "roles": [
+      "thickener",
+      "emulsifier",
+      "stabiliser"
+    ]
+  },
+  "en:e127": {
+    "id": 3740,
+    "roles": [
+      "colour"
+    ]
+  },
+  "en:e297": {
+    "id": 1723,
+    "roles": [
+      "flavouring-agent",
+      "acidity-regulator"
+    ]
+  },
+  "en:e235": {
+    "id": 3255,
+    "roles": [
+      "preservative"
+    ]
+  },
+  "en:e1414": {
+    "id": 1765,
+    "roles": [
+      "thickener",
+      "emulsifier",
+      "stabiliser"
+    ]
+  },
+  "en:e462": {
+    "id": 3196,
+    "roles": [
+      "tableting-aid",
+      "thickener",
+      "adjuvant",
+      "bulking-agent",
+      "carrier"
+    ]
+  },
+  "en:e130": {
+    "id": 2558,
+    "roles": [
+      "colour"
+    ]
+  },
+  "en:e957": {
+    "id": 4169,
+    "roles": [
+      "flavour-enhancer",
+      "sweetener"
+    ]
+  },
+  "en:e420ii": {
+    "id": 3856,
+    "roles": [
+      "texturizer",
+      "thickener",
+      "bulking-agent",
+      "humectant",
+      "sequestrant",
+      "sweetener"
+    ]
+  },
+  "en:e239": {
+    "id": 1720,
+    "roles": [
+      "preservative"
+    ]
+  },
+  "en:e420": {
+    "id": 3018,
+    "roles": [
+      "texturizer",
+      "thickener",
+      "bulking-agent",
+      "humectant",
+      "sequestrant",
+      "stabiliser",
+      "sweetener"
+    ]
+  },
+  "en:e495": {
+    "id": 3009,
+    "roles": [
+      "emulsifier"
+    ]
+  },
+  "en:e210": {
+    "id": 4530,
+    "roles": [
+      "preservative"
+    ]
+  },
+  "en:e556": {
+    "id": 1347,
+    "roles": [
+      "anticaking-agent"
+    ]
+  },
+  "en:e352": {
+    "id": 90,
+    "roles": [
+      "acidity-regulator",
+      "flavour-enhancer"
+    ],
+    "example": "CALCIUM DL-MALATE"
+  },
+  "en:e400": {
+    "id": 1159,
+    "roles": [
+      "thickener",
+      "emulsifier",
+      "gelling-agent",
+      "stabiliser"
+    ]
+  },
+  "en:e468": {
+    "id": 2977,
+    "roles": [
+      "tableting-aid",
+      "adjuvant"
+    ]
+  },
+  "en:e180": {
+    "id": 2870,
+    "roles": [
+      "colour"
+    ]
+  },
+  "en:e944": {
+    "id": 3112,
+    "roles": [
+      "extraction-solvent",
+      "propellent-gas"
+    ]
+  },
+  "en:e124": {
+    "id": 4941,
+    "roles": [
+      "colour"
+    ]
+  },
+  "en:e539": {
+    "id": 1812,
+    "roles": [
+      "antioxidant",
+      "preservative",
+      "sequestrant"
+    ]
+  },
+  "en:e918": {
+    "id": 1041,
+    "roles": [
+      "flour-treatment-agent"
+    ]
+  },
+  "en:e246": {
+    "id": 6606,
+    "roles": [
+      "preservative"
+    ]
+  },
+  "en:e352i": {
+    "id": 90,
+    "roles": [
+      "acidity-regulator",
+      "flavour-enhancer"
+    ],
+    "example": "CALCIUM DL-MALATE"
+  },
+  "en:e585": {
+    "id": 1497,
+    "roles": [
+      "colour-retention-agent",
+      "nutrient-supplement"
+    ]
+  },
+  "en:e510": {
+    "id": 3028,
+    "roles": [
+      "yeast-food",
+      "flour-treatment-agent"
+    ]
+  },
+  "en:e174": {
+    "id": 3411,
+    "roles": [
+      "colour"
+    ]
+  },
+  "en:e484": {
+    "id": 2448,
+    "roles": [
+      "emulsifier",
+      "sequestrant"
+    ]
+  },
+  "en:e104": {
+    "id": 3466,
+    "roles": [
+      "colour"
+    ]
+  },
+  "en:e160aiii": {
+    "id": 65,
+    "roles": [
+      "colour"
+    ]
+  },
+  "en:e493": {
+    "id": 246,
+    "roles": [
+      "emulsifier",
+      "stabiliser"
+    ]
+  },
+  "en:e554": {
+    "id": 2371,
+    "roles": [
+      "anticaking-agent"
+    ]
+  },
+  "en:e201": {
+    "id": 4755,
+    "roles": [
+      "preservative"
+    ]
+  },
+  "en:e218": {
+    "id": 342,
+    "roles": [
+      "preservative"
+    ]
+  },
+  "en:e221": {
+    "id": 2993,
+    "roles": [
+      "antioxidant",
+      "preservative"
+    ]
+  },
+  "en:e392": {
+    "id": 6311,
+    "roles": [
+      "antioxidant"
+    ],
+    "example": "ROSEMARY EXTRACT"
+  },
+  "en:e943a": {
+    "id": 159,
+    "roles": [
+      "propellent-gas"
+    ]
+  },
+  "en:e956": {
+    "id": 1160,
+    "roles": [
+      "sweetener"
+    ]
+  },
+  "en:e553b": {
+    "id": 2965,
+    "roles": [
+      "thickener",
+      "anticaking-agent",
+      "bulking-agent",
+      "chewing-gum-base-compound",
+      "filtering-aid",
+      "glazing-agent"
+    ]
+  },
+  "en:e132": {
+    "id": 2109,
+    "roles": [
+      "colour"
+    ]
+  },
+  "en:e501i": {
+    "id": 2711,
+    "roles": [
+      "acidity-regulator"
+    ]
+  },
+  "en:e1443": {
+    "id": 2342,
+    "roles": [
+      "thickener",
+      "emulsifier"
+    ]
+  },
+  "en:e283": {
+    "id": 2401,
+    "roles": [
+      "preservative"
+    ]
+  },
+  "en:e428": {
+    "id": 1462,
+    "roles": [
+      "emulsifier",
+      "gelling-agent",
+      "stabiliser"
+    ],
+    "example": "EDIBLE GELATIN"
+  },
+  "en:e164": {
+    "id": 3912,
+    "roles": [
+      "flavouring-agent",
+      "colour"
+    ]
+  },
+  "en:e621": {
+    "id": 2257,
+    "roles": [
+      "flavour-enhancer"
+    ]
+  },
+  "en:e939": {
+    "id": 1880,
+    "roles": [
+      "processing-aid"
+    ]
+  },
+  "en:e518": {
+    "id": 3645,
+    "roles": [
+      "nutrient-supplement"
+    ]
+  },
+  "en:e460i": {
+    "id": 281,
+    "roles": [
+      "anticaking-agent",
+      "emulsifier",
+      "stabiliser"
+    ]
+  },
+  "en:e521": {
+    "id": 844,
+    "roles": [
+      "acidity-regulator",
+      "firming-agent"
+    ]
+  },
+  "en:e296": {
+    "id": 5163,
+    "roles": [
+      "flavouring-agent",
+      "acidity-regulator"
+    ],
+    "example": "DL-MALIC ACID"
+  },
+  "en:e961": {
+    "id": 5107,
+    "roles": [
+      "flavour-enhancer",
+      "sweetener"
+    ]
+  },
+  "en:e419": {
+    "id": 1207,
+    "roles": [
+      "thickener",
+      "carrier",
+      "emulsifier",
+      "stabiliser"
+    ]
+  },
+  "en:e1204": {
+    "id": 4523,
+    "roles": [
+      "thickener",
+      "glazing-agent"
+    ]
+  },
+  "en:e451ii": {
+    "id": 2834,
+    "roles": [
+      "texturizer",
+      "thickener"
+    ]
+  },
+  "en:e252": {
+    "id": 390,
+    "roles": [
+      "colour-retention-agent",
+      "preservative"
+    ]
+  },
+  "en:e310": {
+    "id": 1272,
+    "roles": [
+      "antioxidant"
+    ]
+  },
+  "en:e170ii": {
+    "id": 1528,
+    "roles": [
+      "anticaking-agent",
+      "colour",
+      "stabiliser"
+    ]
+  },
+  "en:e514ii": {
+    "id": 5692,
+    "roles": [
+      "acid"
+    ]
+  },
+  "en:e340iii": {
+    "id": 2985,
+    "roles": [
+      "acidity-regulator",
+      "sequestrant",
+      "stabiliser"
+    ]
+  },
+  "en:e430": {
+    "id": 3587,
+    "roles": [
+      "emulsifier"
+    ]
+  },
+  "en:e385": {
+    "id": 3011,
+    "roles": [
+      "preservative",
+      "sequestrant"
+    ]
+  },
+  "en:e242": {
+    "id": 1032,
+    "roles": [
+      "preservative"
+    ]
+  },
+  "en:e579": {
+    "id": 1395,
+    "roles": [
+      "colour-retention-agent",
+      "nutrient-supplement"
+    ],
+    "example": "FERROUS GLUCONATE"
+  },
+  "en:e552": {
+    "id": 1559,
+    "roles": [
+      "anticaking-agent"
+    ]
+  },
+  "en:e629": {
+    "id": 1527,
+    "roles": [
+      "flavour-enhancer"
+    ]
+  },
+  "en:e965ii": {
+    "id": 4277,
+    "roles": [
+      "texturizer",
+      "thickener",
+      "bulking-agent",
+      "humectant",
+      "stabiliser",
+      "sweetener"
+    ]
+  },
+  "en:e407": {
+    "id": 377,
+    "roles": [
+      "thickener",
+      "emulsifier",
+      "gelling-agent",
+      "stabiliser"
+    ]
+  },
+  "en:e927b": {
+    "id": 2658,
+    "roles": [
+      "texturizer",
+      "thickener",
+      "yeast-food",
+      "chewing-gum-base-compound"
+    ],
+    "example": "UREA"
+  },
+  "en:e509": {
+    "id": 458,
+    "roles": [
+      "firming-agent"
+    ]
+  },
+  "en:e356": {
+    "id": 2972,
+    "roles": [
+      "acidity-regulator"
+    ]
+  },
+  "en:e1510": {
+    "id": 2404,
+    "roles": [
+      "flavouring-agent",
+      "carrier",
+      "extraction-solvent"
+    ]
+  },
+  "en:e1423": {
+    "id": 79,
+    "roles": [
+      "thickener",
+      "emulsifier"
+    ]
+  },
+  "en:e1410": {
+    "id": 2816,
+    "roles": [
+      "thickener",
+      "stabiliser"
+    ]
+  },
+  "en:e529": {
+    "id": 94,
+    "roles": [
+      "yeast-food",
+      "acidity-regulator",
+      "flour-treatment-agent"
+    ]
+  },
+  "en:e427": {
+    "id": 5876,
+    "roles": [
+      "thickener",
+      "emulsifier",
+      "gelling-agent",
+      "humectant"
+    ]
+  },
+  "en:e542": {
+    "id": 1044,
+    "roles": [
+      "emulsifier",
+      "humectant",
+      "sequestrant"
+    ]
+  },
+  "en:e917": {
+    "id": 2776,
+    "roles": [
+      "flour-treatment-agent"
+    ]
+  },
+  "en:e122": {
+    "id": 1704,
+    "roles": [
+      "colour"
+    ]
+  },
+  "en:e321": {
+    "id": 2142,
+    "roles": [
+      "antioxidant"
+    ]
+  },
+  "en:e307c": {
+    "id": 3025,
+    "roles": [
+      "antioxidant"
+    ]
+  },
+  "en:e482": {
+    "id": 3053,
+    "roles": [
+      "emulsifier",
+      "stabiliser"
+    ]
+  },
+  "en:e301": {
+    "id": 2372,
+    "roles": [
+      "antioxidant"
+    ]
+  },
+  "en:e102": {
+    "id": 3885,
+    "roles": [
+      "colour"
+    ]
+  },
+  "en:e503ii": {
+    "id": 133,
+    "roles": [
+      "raising-agent"
+    ]
+  },
+  "en:e1201": {
+    "id": 4938,
+    "roles": [
+      "tableting-aid",
+      "thickener",
+      "adjuvant",
+      "emulsifier",
+      "filtering-aid",
+      "stabiliser"
+    ]
+  },
+  "en:e631": {
+    "id": 2512,
+    "roles": [
+      "flavour-enhancer"
+    ]
+  },
+  "en:e942": {
+    "id": 1090,
+    "roles": [
+      "antioxidant",
+      "foaming-agent",
+      "propellent-gas"
+    ]
+  },
+  "en:e927a": {
+    "id": 538,
+    "roles": [
+      "flour-treatment-agent"
+    ]
+  }
+}

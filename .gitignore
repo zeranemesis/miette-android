@@ -1,0 +1,9 @@
+/work/
+/app/src/main/assets/catalog.db
+*.apk
+*.idsig
+*.jks
+*.keystore
+*.pem
+.env
+local.properties

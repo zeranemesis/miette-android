@@ -1,0 +1,14 @@
+{
+  "source": "https://static.openfoodfacts.org/data/en.openfoodfacts.org.products.csv.gz",
+  "sha256": "020f9174368a81cd90fa8240cc244224e867866bb55e4c2991e8d768512b86ee",
+  "license": "Open Food Facts · ODbL 1.0 / DbCL",
+  "total": 4961472,
+  "fr": 1306346,
+  "invalid": 672539,
+  "selected": [
+    90000,
+    10000
+  ],
+  "featured": 13,
+  "version": "e3f5b8bb5c0f8d8d86d54c1332f5efa8ac4c5609aa10d6da4b1b9fde6e3c4213"
+}
